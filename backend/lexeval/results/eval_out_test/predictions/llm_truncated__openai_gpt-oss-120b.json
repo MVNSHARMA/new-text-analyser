@@ -1,0 +1,1835 @@
+{
+ "doc_002": {
+  "judges": [
+   "K. Vinod Chandran",
+   "N.V. Anjaria"
+  ],
+  "lawyers": [
+   "Manohar Pratap",
+   "Ms. Bhavana Bisht",
+   "Kshitij Mittal",
+   "Aryan Sharma",
+   "Mukesh Kumar"
+  ],
+  "complainant": "Shyam Lal (owner of the utility vehicle)",
+  "accused": "Shriram General Insurance Co. Ltd. and Others",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No(s). 5177-81 of 2022",
+  "document_subtype": "Judgment",
+  "what_happened": "The owner of a utility van involved in a motor accident filed five claim petitions for loss of life and injuries. The High Court had ordered a \"pay and recover\" direction, holding that the policy restricted passenger carriage. The insurer argued the vehicle was only for goods and the passengers were not covered. Evidence showed the vehicle was a utility van with a 4+1 seating capacity and was carrying passengers lawfully. The Supreme Court found the High Court order unsustainable and restored the tribunal's award, holding the insurer liable for full compensation.",
+  "crime_or_issue": "Insurance liability for motor accident",
+  "sections_involved": [
+   "Motor Vehicles Act, 1988",
+   "Workmen’s Compensation Act, 1923"
+  ],
+  "judgment": "The Supreme Court set aside the High Court's pay and recover order, restored the tribunal's award, and directed the insurer to pay full compensation with a 1/3 deduction on loss of income.",
+  "judgment_date": "04 September 2025",
+  "judgment_outcome": "Allowed",
+  "penalty_or_relief": "Insurance company ordered to pay full compensation to claimants, with a one‑third deduction on loss‑of‑income component as per tribunal guidelines.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 1.9961998462677002,
+   "parse_failed": false
+  }
+ },
+ "doc_003": {
+  "judges": [
+   "K. Vinod Chandran",
+   "N.V. Anjaria"
+  ],
+  "lawyers": [
+   "Raghavendra Srivatsa",
+   "Prashant Gouder",
+   "D.L. Chidananda",
+   "Sharanagouda Patil",
+   "Supreeta Sharanagouda"
+  ],
+  "complainant": "Smt. Arifa & Ors.",
+  "accused": "Abhiman Apartment Cooperative Housing Society Ltd. & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Special Leave Petition (C) 18180 of 2025",
+  "document_subtype": "Judgment/Order",
+  "what_happened": "The petitioners filed a fresh suit alleging coercion and misrepresentation in the execution of a Power of Attorney and sought injunction, declaration of title and possession. The suit had previously been dismissed by the trial court, affirmed by the first appellate court and the High Court. The High Court granted liberty to file a comprehensive suit, which was later dismissed on grounds of res judicata, limitation and non‑joinder of necessary parties. The Supreme Court affirmed the High Court's dismissal and rejected the Special Leave Petition.",
+  "crime_or_issue": "Res judicata and limitation",
+  "sections_involved": [
+   "Section 11 CPC",
+   "Limitation Act 1963 Section 14"
+  ],
+  "judgment": "The Supreme Court dismissed the Special Leave Petition, affirming the High Court's order dismissing the fresh suit.",
+  "judgment_date": "14 July 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "None",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 1.695199966430664,
+   "parse_failed": false
+  }
+ },
+ "doc_004": {
+  "judges": [
+   "J.B. Pardiwala",
+   "R. Mahadevan"
+  ],
+  "lawyers": [
+   "Sana Raees Khan",
+   "Smiti Verma",
+   "Pranay Shridhar Chitale",
+   "Beleena Biju",
+   "Sarvesh Singh Baghel",
+   "Nupur Dubey",
+   "Shaurya Krishna",
+   "Anand Mishra",
+   "Sachin Midha"
+  ],
+  "complainant": "Respondent No.4 (informant)",
+  "accused": "Shailesh Kumar Singh",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 2963 of 2025",
+  "document_subtype": "Supreme Court Judgment",
+  "what_happened": "The appellant filed a writ petition under Article 226 seeking quashment of an FIR lodged by Respondent No.4 for alleged cheating and breach of trust. The High Court had directed mediation and ordered the appellant to pay Rs.25 lakh to the complainant. The Supreme Court held that the dispute was civil in nature, the FIR disclosed no criminal element, and the High Court erred in directing payment. Consequently, the FIR was quashed.",
+  "crime_or_issue": "Quashing of FIR",
+  "sections_involved": [
+   "Section 60(b) BNS 2023",
+   "Section 316(2) BNS 2023",
+   "Section 318(2) BNS 2023"
+  ],
+  "judgment": "The Supreme Court quashed the FIR and allowed the appeal.",
+  "judgment_date": "14 July 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Quashing of the FIR; no monetary penalty imposed",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 2.02392315864563,
+   "parse_failed": false
+  }
+ },
+ "doc_005": {
+  "judges": [
+   "Vikram Nath",
+   "Sandeep Mehta"
+  ],
+  "lawyers": [
+   "Aditya Aggarwal",
+   "Ms. Pooja",
+   "Shri Bhagwan",
+   "Ms. Kumari Rashmi Rani",
+   "Ms. Rashi Jaiswal",
+   "Vipin Kumar Jai",
+   "Ms. Nidhi"
+  ],
+  "complainant": "Pradeep Bhardwaj (appellant‑husband)",
+  "accused": "Priya (respondent‑wife)",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 9502 of 2025",
+  "document_subtype": "Supreme Court Judgment",
+  "what_happened": "The husband filed a divorce petition under Section 13(1)(a) of the Hindu Marriage Act alleging cruelty and irretrievable breakdown of the marriage. The Family Court dismissed the petition, and the Delhi High Court upheld that dismissal. The husband appealed to the Supreme Court, which examined the long‑standing separation, animosity, and the acquittal of both parties in a cruelty case, and found the marriage irretrievably broken.",
+  "crime_or_issue": "Irretrievable breakdown of marriage",
+  "sections_involved": [
+   "Section 13(1)(a) Hindu Marriage Act",
+   "Section 24 Hindu Marriage Act",
+   "Article 142 Constitution of India"
+  ],
+  "judgment": "The Supreme Court set aside the High Court order, granted a decree of divorce, and enhanced maintenance to Rs.15,000 per month for the wife and minor child.",
+  "judgment_date": "15 July 2025",
+  "judgment_outcome": "Allowed",
+  "penalty_or_relief": "Divorce decree and monthly maintenance of Rs.15,000 to respondent and minor child",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.93394374847412,
+   "parse_failed": false
+  }
+ },
+ "doc_006": {
+  "judges": [
+   "Vikram Nath",
+   "Sandeep Mehta"
+  ],
+  "lawyers": [
+   "Manish Goswami",
+   "Rameshwar Prasad Goyal",
+   "Gaurav Shukla",
+   "Chinmoy Pradip Sharma",
+   "Shuvodeep Roy",
+   "Irfan Hasieb",
+   "Vijay Deora",
+   "Aditya Agarwal"
+  ],
+  "complainant": "Amanjot Singh Chadha",
+  "accused": "Union of India & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Writ Petition (Civil) No. 911 of 2022",
+  "document_subtype": "Writ Petition Order/Judgment",
+  "what_happened": "The petitioner sought a writ under Article 32 to compel the Union and States to implement Section 6 of the Anand Marriage Act, 1909, which mandates registration of Anand Karaj marriages. The Supreme Court examined the lack of rules and notified procedures across states and Union territories. It directed all respondents to frame, notify, and publish rules within specified timeframes and to ensure non‑discriminatory registration of such marriages. Interim measures were also ordered for Goa and Sikkim.",
+  "crime_or_issue": "Implementation of Section 6",
+  "sections_involved": [
+   "Section 6 Anand Marriage Act, 1909",
+   "Article 32 Constitution of India",
+   "Article 371F(n)"
+  ],
+  "judgment": "The Court issued mandatory directions for all States and Union Territories to frame and notify rules under Section 6 of the Anand Marriage Act within four months, ensure registration of Anand Karaj marriages without discrimination, and appoint nodal officers for compliance; specific interim directives were given to Goa and Sikkim.",
+  "judgment_date": "04 September 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Time‑bound rule‑making, non‑discriminatory registration of Anand Karaj marriages, and appointment of nodal officers for compliance",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.085907220840454,
+   "parse_failed": false
+  }
+ },
+ "doc_007": {
+  "judges": [
+   "Sudhanshu Dhulia",
+   "Prashant Kumar Mishra"
+  ],
+  "lawyers": [
+   "Raghunatha Sethupathy B."
+  ],
+  "complainant": "Appellant (son of the deceased plaintiff)",
+  "accused": "Respondent No.1 (sister of the appellant) and Respondent No.2 (R. R. Jagadesan)",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 3395 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "The mother, Pappammal, filed a suit for recovery of possession. She died during the suit, and her son applied to be substituted as the legal representative using a registered will. The trial court initially dismissed his application for lack of a legal heir certificate, but the Supreme Court later restored it, allowing his substitution. The daughter/sister then filed an application to be impleaded as a defendant, which lower courts allowed. The appellant contested this, arguing she should not be impleaded. The Supreme Court held that all necessary parties must be heard and upheld the lower courts' orders.",
+  "crime_or_issue": "Impleadment of necessary parties",
+  "sections_involved": [
+   "Order I r.10(2) CPC",
+   "Order XXII Rule 51 CPC",
+   "Order XII Rule 5 CPC"
+  ],
+  "judgment": "The appeal is dismissed; the orders of the High Court and Trial Court allowing the sister to be impleaded are upheld.",
+  "judgment_date": "27 February 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "None",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.18821096420288,
+   "parse_failed": false
+  }
+ },
+ "doc_008": {
+  "judges": [
+   "Sudhanshu Dhulia",
+   "Ahsanuddin Amanullah"
+  ],
+  "lawyers": [
+   "C.M. Angadi",
+   "Rameshwar Prasad Goyal",
+   "Sanket M. Yenagi",
+   "Nikhil Jain",
+   "Chinmay Deshpande",
+   "Anirudh Sanganeria"
+  ],
+  "complainant": "Manjunath Tirakappa Malagi and Anr. (appellants)",
+  "accused": "Respondents (defendants) – father, mother and other family members",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 5373 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellants filed a suit seeking to declare a compromise decree, which had partitioned 7 acres of joint family property, as null and void, alleging coercion of their father. The trial court dismissed the suit, the High Court upheld the dismissal, and the appellants appealed to the Supreme Court. The Supreme Court examined the validity of challenging a compromise decree by a fresh suit and the applicability of res judicata. It held that a fresh suit is not a valid remedy and the appeal was dismissed.",
+  "crime_or_issue": "Challenge to compromise decree",
+  "sections_involved": [
+   "Order 23 Rule 3A CPC",
+   "Order 2 Rule 2 CPC"
+  ],
+  "judgment": "The appeal is dismissed; the compromise decree stands and the appellants' suit is barred.",
+  "judgment_date": "21 April 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "None",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 18.96857190132141,
+   "parse_failed": false
+  }
+ },
+ "doc_009": {
+  "judges": [
+   "Abhay S. Oka",
+   "Ujjal Bhuyan"
+  ],
+  "lawyers": [
+   "Vairawan A.S",
+   "Ms. Jaswanthi A",
+   "Ms. Aaina Verma",
+   "Amit Kumar",
+   "Sabarish Subramanian",
+   "Vishnu Unnikrishnan",
+   "Ms. Jahnavi Taneja",
+   "Danish Saifi",
+   "A Velan",
+   "Ms. Navpreet Kaur",
+   "Prince Singh",
+   "Nilay Rai"
+  ],
+  "complainant": "Ramesh Kumaran (first appellant)",
+  "accused": "Second respondent (lawyer opposing Ramesh Kumaran)",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 1318 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "Two lawyers filed cross‑FIRs arising from a personal and professional dispute on 18 December 2017, alleging assault, insult and threat. Both FIRs cited sections 294(b), 323 and 506(1) IPC. The parties later tendered unconditional apologies and sought an amicable settlement. The Supreme Court, invoking Article 142, examined the mutual interests and ordered the FIRs to be quashed.",
+  "crime_or_issue": "Cross FIRs over assault",
+  "sections_involved": [
+   "Section 294(b) IPC",
+   "Section 323 IPC",
+   "Section 506(1) IPC"
+  ],
+  "judgment": "Both FIRs were quashed; the first FIR only against the second respondent and the second FIR entirely, based on the parties' apologies and settlement.",
+  "judgment_date": "27 March 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Quashing of FIRs and related criminal proceedings; no penalty imposed",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.1185519695282,
+   "parse_failed": false
+  }
+ },
+ "doc_010": {
+  "judges": [
+   "J.B. Pardiwala",
+   "K.V. Viswanathan"
+  ],
+  "lawyers": [
+   "B.K. Sharma",
+   "Kaushik Choudhury",
+   "Jyotirmoy Chatterjee",
+   "Saksham Garg",
+   "Nilim Sharma",
+   "Tapasya Kakaty",
+   "Sumant Datt",
+   "Durga Dutt",
+   "Santosh Kumar Yadav",
+   "Rajeev Kumar",
+   "Pradeep Yadav",
+   "Ravleen Kaur Kalsi",
+   "Amrander Chauby",
+   "Mayank Kumar",
+   "Pranab Prakash"
+  ],
+  "complainant": "Original Plaintiff (Respondent No.6)",
+  "accused": "Defendant No.1 (Nilima Das Gupta, Deceased)",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 11074 of 2025",
+  "document_subtype": "Supreme Court Judgment",
+  "what_happened": "The appeal concerned whether the son of Defendant No.1 could testify on behalf of his mother in a civil title suit. The High Court had held the son incompetent under Section 120 of the Evidence Act and set aside the lower court's decision. The Supreme Court examined the applicability of Sections 118 and 120, concluding that the son could not be declared incompetent solely on that basis and that his testimony should not be wholly discarded. Consequently, the Supreme Court set aside the High Court judgment and remanded the matter for fresh consideration.",
+  "crime_or_issue": "Competent witness testimony",
+  "sections_involved": [
+   "Section 118 Evidence Act 1872",
+   "Section 120 Evidence Act 1872"
+  ],
+  "judgment": "Set aside the High Court judgment and remand the case for fresh consideration of the substantive legal question.",
+  "judgment_date": "19 August 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Matter remanded to High Court for fresh consideration",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.21444296836853,
+   "parse_failed": false
+  }
+ },
+ "doc_014": {
+  "judges": [
+   "J.B. Pardiwala",
+   "R. Mahadevan"
+  ],
+  "lawyers": [
+   "Dilip Annasaheb Taur",
+   "Amol Y. Deshmukh",
+   "Uday B Dube",
+   "Sanyukta Suryavanshi",
+   "Kailas Bajirao Autade",
+   "Samrat Krishnarao Shinde",
+   "Siddharth Dharmadhikari",
+   "Aaditya Aniruddha Pande"
+  ],
+  "complainant": "Mother of the deceased (de facto complainant)",
+  "accused": "Vishwanath and co‑accused (four persons)",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 1086 of 2017",
+  "document_subtype": "Judgment",
+  "what_happened": "The deceased daughter allegedly committed suicide after being harassed by her husband, his family and his first wife. The father filed an FIR alleging abetment of suicide under Sections 306, 498A and 34 IPC. The High Court acquitted the accused, and the mother appealed to the Supreme Court, raising issues about the admissibility of FIR contents when the informant died before testifying. The Supreme Court held there was insufficient evidence of abetment and dismissed the appeal.",
+  "crime_or_issue": "Abetment of suicide",
+  "sections_involved": [
+   "Section 306 IPC",
+   "Section 498A IPC",
+   "Section 34 IPC",
+   "Section 67 Evidence Act",
+   "Section 113A Evidence Act"
+  ],
+  "judgment": "The Supreme Court dismissed the appeal, upholding the High Court's acquittal of the accused.",
+  "judgment_date": "30 January 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Acquittal upheld; no penalty imposed",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 22.380715131759644,
+   "parse_failed": false
+  }
+ },
+ "doc_015": {
+  "judges": [
+   "Abhay S. Oka",
+   "K.V. Viswanathan"
+  ],
+  "lawyers": [
+   "Pradeep Kumar Yadav",
+   "Anjale Kumari",
+   "Vishal Thakre",
+   "Gopal Singh",
+   "Sanjeev Malhotra",
+   "Abhimanyu Singh",
+   "Pashupathi Nath Razdan",
+   "Deepak Raj"
+  ],
+  "complainant": "State of Madhya Pradesh",
+  "accused": "Mahendra Awase",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 221 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellant Mahendra Awase was charged under Section 306 IPC for allegedly abetting the suicide of Ranjeet Chauhan. The prosecution alleged that Awase, acting as a loan recovery agent, pressured the deceased to repay a loan, leading to his suicide. The Supreme Court examined the evidence, including a suicide note, and found no active instigation or creation of circumstances leaving the deceased with no option but suicide. Consequently, the Court held the charge unsupported and discharged the appellant.",
+  "crime_or_issue": "Abetment of suicide",
+  "sections_involved": [
+   "Section 306 IPC",
+   "Section 108 BN S 2023",
+   "Section 45 BN S 2023"
+  ],
+  "judgment": "The appellant is discharged from the proceedings and the charges under Section 306 are quashed.",
+  "judgment_date": "17 January 2025",
+  "judgment_outcome": "Discharged",
+  "penalty_or_relief": "Discharge from proceedings; charges under Section 306 IPC set aside",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.95076584815979,
+   "parse_failed": false
+  }
+ },
+ "doc_016": {
+  "judges": [
+   "J.B. Pardiwala",
+   "R. Mahadevan"
+  ],
+  "lawyers": [
+   "N. Venkataraman",
+   "A.S.G.",
+   "Raj Bahadur Yadav",
+   "Suyash Pandey",
+   "Navanjay Mahapatra",
+   "V. Chandrashekhara Bharathi",
+   "Chinmayee Chandra"
+  ],
+  "complainant": "Revenue",
+  "accused": "Principal Commissioner of Income Tax-4 & Anr.",
+  "court": "Supreme Court of India",
+  "case_number": "Special Leave Petition (Civil) No. 63 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "The Revenue sought to challenge a High Court order that affirmed an Income Tax Appellate Tribunal decision allowing a capital loss claim by the assessee after a reduction in share capital. The issue was whether reduction of share capital constitutes a \"sale, exchange or relinquishment of the asset\" under Section 2(47) of the Income Tax Act. The Supreme Court examined the facts of the share reduction and the extinguishment of rights, and held that it falls within the definition of a transfer.",
+  "crime_or_issue": "Interpretation of s.2(47) transfer",
+  "sections_involved": [
+   "Section 2(47) Income Tax Act, 1961",
+   "Companies Act, 2013"
+  ],
+  "judgment": "The petition was dismissed; the reduction in share capital is covered by Section 2(47) and the assessee's capital loss claim stands.",
+  "judgment_date": "02 January 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "No penalty; relief to assessee affirmed",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.14534091949463,
+   "parse_failed": false
+  }
+ },
+ "doc_018": {
+  "judges": [
+   "B.R. Gavai",
+   "Augustine George Masih"
+  ],
+  "lawyers": [],
+  "complainant": "Manohar and Others (farmers)",
+  "accused": "State of Maharashtra & Others",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 9870 of 2025",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "The appellants, a group of farmers, challenged the compensation awarded for land acquired under the Maharashtra Industrial Development Act, 1961. The Reference Court had ignored the highest sale exemplar (Rs. 72,900 per acre) and set compensation at Rs. 32,000 per acre. The Supreme Court held that the highest bona‑fide sale exemplar must be considered, applied a 20% deduction, and directed the compensation to be enhanced. The lower judgments were quashed.",
+  "crime_or_issue": "Land acquisition compensation valuation",
+  "sections_involved": [
+   "Maharashtra Industrial Development Act, 1961",
+   "Land Acquisition Act, 1894 s.51A",
+   "Section 23(1-A) Land Acquisition Act",
+   "Section 23(2) Land Acquisition Act",
+   "Section 28 Land Acquisition Act"
+  ],
+  "judgment": "The Supreme Court quashed the earlier judgments, allowed the appeals, and directed that compensation be increased to Rs. 58,320 per acre with applicable solatium and interest.",
+  "judgment_date": "28 July 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Compensation enhanced to Rs. 58,320 per acre plus solatium and interest as per Sections 23(1-A), 23(2) and 28 of the Land Acquisition Act, 1894",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 22.328913927078247,
+   "parse_failed": false
+  }
+ },
+ "doc_019": {
+  "judges": [
+   "Nongmeikapam Kotiswar Singh",
+   "Manmohan"
+  ],
+  "lawyers": [
+   "V. Somnath Ghoshal",
+   "Anupama Chakraborty",
+   "Sahid Uddin Ahmed",
+   "Towseef Ahmad Dar",
+   "Ms. Zinat Sulta"
+  ],
+  "complainant": "Unnamed complainant (alleged tenant of A)",
+  "accused": "Tuhin Kumar Biswas @ Bumba",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 5146 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "The complainant alleged that the accused intimidated her and her companions while they attempted to enter a property, clicked photographs and videos of her without consent, and restrained her entry. A FIR was filed under IPC sections 341, 354C, and 506, and a chargesheet was submitted. The trial court dismissed the accused's discharge application, but the High Court also dismissed the revision petition. The Supreme Court examined the sufficiency of suspicion and found the FIR and chargesheet did not substantiate the alleged offences.",
+  "crime_or_issue": "Criminal intimidation and voyeurism",
+  "sections_involved": [
+   "Section 341 IPC",
+   "Section 354C IPC",
+   "Section 506 IPC"
+  ],
+  "judgment": "The appeal was allowed; the High Court's order was set aside and the accused was discharged from the case.",
+  "judgment_date": "02 December 2025",
+  "judgment_outcome": "Acquitted",
+  "penalty_or_relief": "Accused discharged; no penalty imposed",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 18.014949798583984,
+   "parse_failed": false
+  }
+ },
+ "doc_021": {
+  "judges": [
+   "J.B. Pardiwala",
+   "Sandeep Mehta"
+  ],
+  "lawyers": [],
+  "complainant": "Lipi Boilers Ltd.",
+  "accused": "Commissioner of Central Excise / Revenue",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No(s). 856-857 of 2011",
+  "document_subtype": "Judgment",
+  "what_happened": "Lipi Boilers Ltd. challenged the inclusion of the value of duty‑paid bought‑out items, delivered at the buyer’s site, in the assessable value of a completely knocked down boiler for excise duty. The revenue had issued a show‑cause notice invoking the extended limitation period under s.11A(1). The Court examined whether the bought‑out items form part of the excisable goods and whether the notice was valid.",
+  "crime_or_issue": "Excise duty valuation",
+  "sections_involved": [
+   "Section 4 Central Excise Act, 1944",
+   "Section 11A(1) Central Excise Act, 1944",
+   "Central Excise Tariff Act, 1985"
+  ],
+  "judgment": "The Court held that the value of the bought‑out items is not to be included in the boiler’s assessable value and that the show‑cause notice issued under the extended limitation period is illegal and invalid. The impugned order was set aside and the appeals allowed.",
+  "judgment_date": "10 November 2025",
+  "judgment_outcome": "Allowed",
+  "penalty_or_relief": "Quashing of the show‑cause notice and set‑aside of the revenue order; no excise duty liability on the bought‑out items.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.893795013427734,
+   "parse_failed": false
+  }
+ },
+ "doc_022": {
+  "judges": [
+   "J.B. Pardiwala",
+   "R. Mahadevan"
+  ],
+  "lawyers": [],
+  "complainant": "Gulshan Kumar",
+  "accused": "Institute of Banking Personnel Selection & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Writ Petition (Civil) No. 1018 of 2022",
+  "document_subtype": "Writ Petition Judgment",
+  "what_happened": "Gulshan Kumar, diagnosed with focal hand dystonia and 25% disability, applied for various recruitment examinations but was denied facilities such as a scribe and compensatory time, which were only provided to benchmark‑disabled candidates. He filed a writ petition seeking equal accommodation for all persons with disabilities. The Court examined the Office Memorandum dated 10‑08‑2022 and found it discriminatory, directing the respondents to extend all benefits to PwD candidates and to issue uniform guidelines.",
+  "crime_or_issue": "Reasonable accommodation for PwD",
+  "sections_involved": [
+   "Rights of Persons with Disabilities Act, 2016",
+   "Article 32 Constitution of India"
+  ],
+  "judgment": "The Court directed that all examination authorities must extend facilities like scribes, compensatory time, and other reasonable accommodations to all persons with disabilities, remove benchmark‑disability restrictions, re‑issue uniform guidelines, set up grievance redressal mechanisms, and enforce compliance.",
+  "judgment_date": "03 February 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Extension of scribe facilities, compensatory time, uniform memorandum for all PwD candidates, extended validity of scribe certificates, grievance portal, incentive programs for scribes, and penal action against non‑compliant authorities.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 18.99817204475403,
+   "parse_failed": false
+  }
+ },
+ "doc_023": {
+  "judges": [
+   "J.B. Pardiwala",
+   "R. Mahadevan"
+  ],
+  "lawyers": [],
+  "complainant": "N.P. Saseendran",
+  "accused": "N.P. Ponnamma & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 4312 of 2025",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "The daughter (respondent No.1) claimed that a 1985 deed executed by her father was a gift/settlement in her favour, giving her title to a property. The father later executed a cancellation deed and a sale deed in 1993, which the daughter contested. The High Court held the 1985 document to be a settlement and declared the later deeds void. The Supreme Court affirmed this view.",
+  "crime_or_issue": "Property ownership dispute",
+  "sections_involved": [
+   "Section 122 Transfer of Property Act, 1882",
+   "Section 123 Transfer of Property Act, 1882",
+   "Section 126 Transfer of Property Act, 1882",
+   "Section 127 Transfer of Property Act, 1882",
+   "Section 128 Transfer of Property Act, 1882",
+   "Article 33 Indian Stamp Act, 1899",
+   "Article 31 Kerala Stamp Act, 1959",
+   "Section 17 Registration Act, 1909",
+   "Section 2(b) Specific Relief Act, 1963",
+   "Section 2(h) Indian Succession Act, 1925"
+  ],
+  "judgment": "The appeal was dismissed, confirming the High Court's decree that the 1985 document is a settlement (gift) in favour of the plaintiff and that the subsequent cancellation and sale deeds are void.",
+  "judgment_date": "24 March 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Each party to bear its own costs",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.189706802368164,
+   "parse_failed": false
+  }
+ },
+ "doc_024": {
+  "judges": [
+   "Dipankar Datta",
+   "Sandeep Mehta"
+  ],
+  "lawyers": [
+   "Nishanth Patil",
+   "Ayush P Shah",
+   "Arijit Dey",
+   "Vignesh Adithiya S",
+   "Mehul Kumar Garg",
+   "S Nagamuthu",
+   "Anand Sanjay M Nuli",
+   "Varun Gowda",
+   "Akhila Wali",
+   "Samina S.",
+   "Abhishekh Singh",
+   "Nuli & Nuli"
+  ],
+  "complainant": "State of Karnataka",
+  "accused": "T.N. Sudhakar Reddy",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 5001 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The High Court of Karnataka quashed an FIR registered against the respondent under the Prevention of Corruption Act, citing lack of a preliminary enquiry. The State appealed to the Supreme Court, arguing that a preliminary enquiry is not mandatory and that the Superintendent of Police can issue a composite order directing FIR registration and investigation. The Supreme Court held that the preliminary enquiry is not a sine qua non and that the composite order under Section 17 PC Act is valid. Consequently, the Supreme Court set aside the High Court order and restored the FIR.",
+  "crime_or_issue": "Preliminary inquiry requirement",
+  "sections_involved": [
+   "Section 17 of the Prevention of Corruption Act, 1988",
+   "Section 154 of the Code of Criminal Procedure",
+   "Section 36 of the Code of Criminal Procedure",
+   "Section 13(1)(b) of the Prevention of Corruption Act",
+   "Section 12 of the Prevention of Corruption Act"
+  ],
+  "judgment": "The Supreme Court quashed the High Court's order that had dismissed the FIR, restored the FIR and allowed the appeal.",
+  "judgment_date": "17 February 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Restoration of FIR and continuation of investigation against the respondent",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 23.552788257598877,
+   "parse_failed": false
+  }
+ },
+ "doc_026": {
+  "judges": [
+   "Dipankar Datta",
+   "Augustine George Masih"
+  ],
+  "lawyers": [],
+  "complainant": "Kesari Nandan Mobile (appellant‑taxpayer)",
+  "accused": "Office of Assistant Commissioner of State Tax (2), Enforcement Division – 5 (respondent)",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 9543 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellant, a mobile business, challenged two fresh provisional attachment orders issued by the tax authority after the earlier order had lapsed after one year under s.83(2) of the CGST Act. The High Court dismissed the writ petition, and the appellant appealed to the Supreme Court. The Supreme Court examined whether a second provisional attachment could be issued without a statutory provision for renewal.",
+  "crime_or_issue": "Renewal of provisional attachment",
+  "sections_involved": [
+   "Section 83(1) Central Goods and Services Tax Act, 2017",
+   "Rule 159(5) Central Goods and Services Tax Rules, 2017"
+  ],
+  "judgment": "The Court held that the revenue could not issue a fresh provisional attachment order after the earlier one had lapsed, as the statute provides no power for renewal. The attachment orders dated 13 November 2024 and 18 December 2024 were set aside and the appellant's bank accounts were ordered to be de‑freezed.",
+  "judgment_date": "14 August 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Bank accounts de‑freezed; attachment lifted; no penalty imposed",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 23.119796991348267,
+   "parse_failed": false
+  }
+ },
+ "doc_027": {
+  "judges": [
+   "Pamidighantam Sri Narasimha",
+   "Manoj Misra"
+  ],
+  "lawyers": [],
+  "complainant": "Suresh Chandra (Deceased) Through LRs. & Ors.",
+  "accused": "Parasram & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal Nos. 9791-9793 of 2025",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "The plaintiff sued the defendants for declaration of title and possession of a suit property, claiming they were tenants. The trial court dismissed the suit, the first appellate court held the plaintiff as owner and the defendants as tenants. On a second appeal, one defendant died and his legal representatives were not substituted in time, leading the High Court to declare the appeal abated. Applications for condonation of delay and substitution were rejected.",
+  "crime_or_issue": "Abatement of appeal due to non‑substitution of legal representatives",
+  "sections_involved": [
+   "Order XXII CPC",
+   "Order XLI Rule 4 CPC"
+  ],
+  "judgment": "The Supreme Court upheld the High Court's finding, held that the entire second appeal abated, and dismissed the appeals.",
+  "judgment_date": "18 July 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Each party to bear its own costs",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 17.815367937088013,
+   "parse_failed": false
+  }
+ },
+ "doc_028": {
+  "judges": [
+   "Pamidighantam Sri Narasimha",
+   "Manoj Misra"
+  ],
+  "lawyers": [],
+  "complainant": "Delhi Pollution Control Committee",
+  "accused": "Lodhi Property Co. Ltd. etc.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No(s). 757-760 of 2013",
+  "document_subtype": "Judgment",
+  "what_happened": "The Delhi Pollution Control Committee challenged the earlier High Court decision that it could not levy restitutionary or compensatory damages under the Water and Air Acts. The matter reached the Supreme Court, which examined the powers granted under s.33A of the Water Act and s.31A of the Air Act. The Court held that the Boards may impose fixed monetary damages or require bank guarantees as ex‑ante measures to prevent environmental harm, provided the process follows principles of natural justice, transparency and non‑arbitrariness.",
+  "crime_or_issue": "Environmental restitution powers",
+  "sections_involved": [
+   "Section 33A Water Act",
+   "Section 31A Air Act"
+  ],
+  "judgment": "The Supreme Court allowed the appeals, set aside the High Court judgment to the extent of the declaration of law, and directed that Pollution Control Boards can impose and collect restitutionary and compensatory damages or require bank guarantees under the specified sections.",
+  "judgment_date": "04 August 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Authority to impose restitutionary/compensatory damages and require bank guarantees as ex‑ante measures",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 19.870489835739136,
+   "parse_failed": false
+  }
+ },
+ "doc_029": {
+  "judges": [
+   "Pamidighantam Sri Narasimha",
+   "Manoj Misra"
+  ],
+  "lawyers": [],
+  "complainant": "Adavya Projects Pvt. Ltd.",
+  "accused": "M/s Vishal Structurals Pvt. Ltd. & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 5297 of 2025",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "The dispute concerned whether a Section 21 notice and joinder under Section 11 are required to implead a party in arbitration, and what the source of an arbitral tribunal's jurisdiction is. The Supreme Court held that a Section 21 notice is mandatory for fixing the commencement of arbitration but its absence does not strip the tribunal of jurisdiction to implead parties. It further clarified that jurisdiction stems from the parties' consent in the arbitration agreement, even for non‑signatories who are bound by the agreement through conduct. Consequently, respondents 2 and 3, though not signatories, were deemed parties to the arbitration agreement and could be impleaded.",
+  "crime_or_issue": "Arbitration jurisdiction and impleadment",
+  "sections_involved": [
+   "Section 11 Arbitration Act",
+   "Section 21 Arbitration Act",
+   "Section 16 Arbitration Act",
+   "Section 7 Arbitration Act"
+  ],
+  "judgment": "Appeal allowed; respondents 2 and 3 are to be impleaded as parties and the arbitral proceedings continued.",
+  "judgment_date": "17 April 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Respondents 2 and 3 impleaded as parties; arbitration proceedings to continue; no order as to costs.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 18.23618507385254,
+   "parse_failed": false
+  }
+ },
+ "doc_030": {
+  "judges": [
+   "J.B. Pardiwala",
+   "R. Mahadevan"
+  ],
+  "lawyers": [],
+  "complainant": "State of Andhra Pradesh",
+  "accused": "P Krishna Mohan Reddy",
+  "court": "Supreme Court of India",
+  "case_number": "Special Leave Petition (Criminal) No. 7532 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "The petitioners sought anticipatory bail in a corruption case. The High Court had denied anticipatory bail relying on confessional statements of co‑accused made under Section 161 of the CrPC. The Supreme Court examined whether such statements can be considered at the stage of anticipatory or regular bail and held they cannot be relied upon. Consequently, the Supreme Court upheld the denial of anticipatory bail and disposed of the Special Leave Petitions.",
+  "crime_or_issue": "Use of co‑accused statements for bail",
+  "sections_involved": [
+   "Section 161 CrPC",
+   "Section 30 Evidence Act",
+   "Section 24 Evidence Act",
+   "Section 25 Evidence Act",
+   "Section 26 Evidence Act",
+   "Section 28 Evidence Act",
+   "Section 29 Evidence Act",
+   "Section 162 CrPC",
+   "Section 409 IPC",
+   "Section 420 IPC"
+  ],
+  "judgment": "The Supreme Court declined to grant anticipatory bail, holding that confessional statements of a co‑accused under Section 161 cannot be considered at the bail stage and that the High Court exercised its discretion judiciously.",
+  "judgment_date": "16 May 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Anticipatory bail denied; Special Leave Petitions disposed of",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 19.35713291168213,
+   "parse_failed": false
+  }
+ },
+ "doc_032": {
+  "judges": [
+   "Vikram Nath",
+   "Prashant Kumar Mishra"
+  ],
+  "lawyers": [
+   "B Ragunath",
+   "Mrs. N C Kavitha",
+   "Vijay Kumar",
+   "K. S. Mahadevan",
+   "Ms. Swati Bansal",
+   "Rangarajan .R",
+   "Aravind Gopinathan",
+   "Rajesh Kumar"
+  ],
+  "complainant": "Deep Mukerjee (appellant/husband)",
+  "accused": "Sreyashi Banerjee (respondent/wife)",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal Nos. 4722-4723 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The husband filed a divorce petition alleging non‑consummation of marriage due to his alleged impotency and sought a potentiality test. The trial court allowed the husband to undergo the test and ordered a medical board to conduct it, also directing the wife to undergo fertility and mental health tests. The High Court set aside the trial court order. On appeal, the Supreme Court held that since the husband was willing to undergo the test, the High Court should have upheld the trial court's order, and it modified the High Court's order accordingly.",
+  "crime_or_issue": "Non‑consummation / Impotency dispute",
+  "sections_involved": [
+   "Section 9 Hindu Marriage Act, 1955",
+   "Section 13(1)(ia) Hindu Marriage Act, 1955",
+   "Section 45 Indian Evidence Act",
+   "Section 151 Code of Civil Procedure, 1908"
+  ],
+  "judgment": "The Supreme Court allowed the appeals in part, upheld the trial court's order directing the husband to undergo a potentiality test, and modified the High Court's order to that effect.",
+  "judgment_date": "05 April 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Order directing the husband to undergo a medical potentiality test within four weeks and submit the report within two weeks.",
+  "_meta": {
+   "n_chars_sent": 6505,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 17.23439598083496,
+   "parse_failed": false
+  }
+ },
+ "doc_033": {
+  "judges": [
+   "Sanjiv Khanna",
+   "Dipankar Datta"
+  ],
+  "lawyers": [
+   "Ranjit Kumar",
+   "Siddharth Bhatnagar",
+   "Tahira Karanjawala",
+   "Arjun Sharma",
+   "Shreyas Maheshwari",
+   "Sukanya Das",
+   "Aditya Sidhra",
+   "Dr. S. Muralidhar",
+   "Zubin Morris",
+   "Nirav Shah",
+   "Udit Gupta",
+   "Prachi Gupta",
+   "Pragya Gupta",
+   "Pallak Bhagat"
+  ],
+  "complainant": "Snehadeep Structures Pvt. Limited",
+  "accused": "Maharashtra Small Scale Industries Development Corporation Ltd.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 3856 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "Snehadeep Structures Pvt. Ltd. (SSPL) entered into a supply/purchase order with MSSIDCL on 30‑03‑1995. A dispute arose over whether MSSIDCL was a \"buyer\" under the Interest on Delayed Payments to Small Scale and Ancillary Industrial Undertakings Act, 1993, and whether SSPL could claim interest on delayed payments. The High Court set aside an arbitral award, holding MSSIDCL was not a buyer for the purpose of the Act. The matter was appealed to the Supreme Court.",
+  "crime_or_issue": "Interest claim under 1993 Act",
+  "sections_involved": [
+   "Section 3 Interest on Delayed Payments to Small Scale and Ancillary Industrial Undertakings Act, 1993",
+   "Section 4 Interest on Delayed Payments to Small Scale and Ancillary Industrial Undertakings Act, 1993",
+   "Section 5 Interest on Delayed Payments to Small Scale and Ancillary Industrial Undertakings Act, 1993"
+  ],
+  "judgment": "The Supreme Court dismissed the appeal, upholding the High Court's decision to set aside the arbitral award.",
+  "judgment_date": "05 March 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "No penalty; appeal dismissed with no order as to costs",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 19.23316478729248,
+   "parse_failed": false
+  }
+ },
+ "doc_034": {
+  "judges": [
+   "J.K. Maheshwari",
+   "Rajesh Bindal"
+  ],
+  "lawyers": [
+   "P.S. Patwalia",
+   "Ranji Thomas",
+   "K N Balgopal",
+   "Rana Mukherjee",
+   "Sudarsh Menon",
+   "Shine P. Sasidhar",
+   "Manish Kumar Tiwari",
+   "Ms. Tatini Basu",
+   "Byrapaneni Suyodhan",
+   "Kumar Shashank",
+   "Ms. Nitya Nambiar",
+   "Avijit Roy",
+   "Samarth Mohanty"
+  ],
+  "complainant": "Mhabemo Ovung & Ors.",
+  "accused": "M. Moanungba & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 9927 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The case concerned the inter‑se seniority of Junior Engineers recruited directly in 2003 and those whose posts of Sectional Officer, Grade‑I were upgraded to Junior Engineer in 2007. A seniority list issued on 26‑03‑2018 placed the directly recruited officers ahead of the upgraded officers, leading to writ petitions. The High Court division bench set aside the list, but the Supreme Court reinstated it, holding that the upgraded officers could not claim seniority from before they entered the cadre.",
+  "crime_or_issue": "Inter se seniority dispute",
+  "sections_involved": [
+   "Nagaland Engineering Services Rules, 1997"
+  ],
+  "judgment": "Supreme Court set aside the division bench order and upheld the seniority list of Junior Engineers dated 26‑03‑2018.",
+  "judgment_date": "28 August 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Seniority list of Junior Engineers upheld; no order as to costs.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.821547031402588,
+   "parse_failed": false
+  }
+ },
+ "doc_035": {
+  "judges": [
+   "C.T. Ravikumar",
+   "Rajesh Bindal"
+  ],
+  "lawyers": [
+   "M.C. Dhingra",
+   "Gaurav Dhingra",
+   "Neeraj",
+   "A.A.G.",
+   "Piyush Beriwal",
+   "Vedansh Anand",
+   "Rudra Paliwal",
+   "Damini Garg",
+   "Nikhil Kumar Chaubey",
+   "Monika Gusain"
+  ],
+  "complainant": "State of Haryana",
+  "accused": "Amit Rana @ Koka & Anr.",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 700 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellants were convicted under Section 307 read with Section 34 IPC for attempting to murder, causing hurt to the victim who became paralysed. The High Court had sentenced them to 14 years rigorous imprisonment and a fine of Rs.1,50,000 each. The Supreme Court examined whether a term beyond ten years is permissible when life imprisonment is not awarded. It held that the maximum term under the first part of Section 307 is ten years.",
+  "crime_or_issue": "Sentencing under Sec 307 IPC",
+  "sections_involved": [
+   "Section 307 IPC",
+   "Section 34 IPC"
+  ],
+  "judgment": "The Supreme Court reduced the rigorous imprisonment term from 14 years to 10 years while keeping the fine unchanged.",
+  "judgment_date": "22 July 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Rigorous imprisonment for 10 years and fine of Rs.1,50,000 each",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.206726789474487,
+   "parse_failed": false
+  }
+ },
+ "doc_036": {
+  "judges": [
+   "B.R. Gavai",
+   "K.V. Viswanathan",
+   "Nongmeikapam Kotiswar Singh"
+  ],
+  "lawyers": [
+   "Siddharth Aggarwal",
+   "Garima Bajaj",
+   "Arjun Garg",
+   "Aakash Nandolia",
+   "Sagun Srivastava",
+   "Kriti Gupta"
+  ],
+  "complainant": "Babulal Ahirwar",
+  "accused": "Mahendra Kumar Sonker",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 520 of 2012",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellant, a patwari, was accused of demanding Rs.500 as illegal gratification during a trap operation and was convicted under s.353 IPC for assaulting trap personnel. Evidence showed only jostling and pushing while trying to escape, with no intent to assault or use criminal force. The prosecution failed to prove the essential ingredients of s.353 IPC. The High Court had upheld the conviction, but the Supreme Court reviewed the case.",
+  "crime_or_issue": "Assault under s.353 IPC",
+  "sections_involved": [
+   "Section 353 IPC",
+   "Section 7 Prevention of Corruption Act",
+   "Section 13(1)(d) Prevention of Corruption Act",
+   "Section 13(2) Prevention of Corruption Act",
+   "Section 201 IPC",
+   "Section 186 IPC"
+  ],
+  "judgment": "The conviction under s.353 IPC and the accompanying sentence were set aside; the appellant was acquitted of that charge.",
+  "judgment_date": "12 August 2024",
+  "judgment_outcome": "Acquitted",
+  "penalty_or_relief": "Conviction and six‑month imprisonment plus fine were cancelled; bail bonds were discharged.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 19.69529700279236,
+   "parse_failed": false
+  }
+ },
+ "doc_037": {
+  "judges": [
+   "Sanjay Karol",
+   "Satish Chandra Sharma"
+  ],
+  "lawyers": [
+   "Devvrat",
+   "Sanjay Kumar Yadav",
+   "Prithvi Pal",
+   "Manoj Jain",
+   "Sudhir Kumar Saxena",
+   "Lokesh Kumar Choudhary",
+   "Tulika Mukherjee",
+   "Ajay Singh",
+   "Sneh Suman",
+   "Beenu Sharma",
+   "Venkat Narayan",
+   "Subodh S. Patil"
+  ],
+  "complainant": "Ramayan Singh",
+  "accused": "Vivek Pal (Vikki Pal) and Punit Pal",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 2168 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The complainant Ramayan Singh filed an FIR alleging that the accused attacked him, his uncle Jitendra Singh and a driver, brutally assaulting the uncle who later died from head injuries. The accused were charged under multiple IPC sections and the Criminal Law Amendment Act. The High Court had granted bail to the accused, which was challenged before the Supreme Court.",
+  "crime_or_issue": "Grant of bail discretion",
+  "sections_involved": [
+   "Section 147 IPC",
+   "Section 148 IPC",
+   "Section 149 IPC",
+   "Section 323 IPC",
+   "Section 504 IPC",
+   "Section 506 IPC",
+   "Section 427 IPC",
+   "Section 394 IPC",
+   "Section 411 IPC",
+   "Section 302 IPC"
+  ],
+  "judgment": "The Supreme Court set aside the High Court's orders granting bail, cancelled the bail bonds, and ordered the accused to be taken into custody with the trial to be concluded within a year.",
+  "judgment_date": "19 April 2024",
+  "judgment_outcome": "Bail Rejected",
+  "penalty_or_relief": "Cancellation of bail and custody of the accused; direction to conclude trial within one year",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.684293031692505,
+   "parse_failed": false
+  }
+ },
+ "doc_038": {
+  "judges": [
+   "Hima Kohli",
+   "Ahsanuddin Amanullah"
+  ],
+  "lawyers": [
+   "Shantanu M. Adkar",
+   "Pravin Satale",
+   "Rishabh Jain",
+   "Rajiv Shankar Dvivedi",
+   "S K Sarkar",
+   "Shivaji M. Jadhav",
+   "Ms. Apurva",
+   "Adarsh Kumar Pandey",
+   "Vignesh Singh",
+   "Dipesh Singhal",
+   "M/S. S.M. Jadhav and Company",
+   "Anshum Jain",
+   "Rameshwar Prasad Goyal",
+   "Ranjan Kumar Pandey",
+   "K.K. Bhat"
+  ],
+  "complainant": "Haresh Shantilal Avlani & Anr.",
+  "accused": "The New India Assurance Co. Ltd.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal Nos. 4029-4030 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellants, parents of deceased accident victims, challenged the High Court's reduction of the compensation multiplier based on the age of the parents rather than the deceased. The Supreme Court held that the age of the deceased must be used for multiplier calculation, quashed the High Court orders, and restored the Motor Accident Claims Tribunal's original multiplier. The insurance company was directed to pay the balance compensation with interest.",
+  "crime_or_issue": "Compensation multiplier determination",
+  "sections_involved": [
+   "Motor Vehicles Act, 1986"
+  ],
+  "judgment": "The Supreme Court restored the MACT multiplier (18/17) and ordered the insurer to pay the balance amount with interest, setting aside the High Court's contrary findings.",
+  "judgment_date": "12 March 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Payment of balance compensation with up-to-date interest to be deposited with MACT within six weeks",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 22.114693880081177,
+   "parse_failed": false
+  }
+ },
+ "doc_039": {
+  "judges": [
+   "Vikram Nath",
+   "Prashant Kumar Mishra"
+  ],
+  "lawyers": [
+   "U.K. Uniyal",
+   "Dinesh Kumar Garg",
+   "Abhishek Garg",
+   "Dhananjay Garg",
+   "Ishaan Tiwari",
+   "R.P. Bansal",
+   "Suresha N.",
+   "Ishita Bist",
+   "Pai Amit",
+   "Pankhuri Bhardwaj",
+   "Nikhil Pahwa",
+   "Abhiyudaya Vats",
+   "Kushal Dube",
+   "Tathagata Dutta",
+   "Vanshika Dubey"
+  ],
+  "complainant": "Hafeez Ur Rahman & Ors.",
+  "accused": "Anish M Rawther @ Anees Mohammed Rawther",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 4120 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The respondents filed a summary suit under Order XXXVII of the CPC seeking recovery of Rs. 1,04,16,576. The trial court rejected their memo to decree the suit, but the Karnataka High Court directed the trial court to accept it. The Supreme Court stayed that order, noting that the suit had already been decreed on 20 April 2023 and no further challenge was made, rendering the appeal infructuous.",
+  "crime_or_issue": "Recovery of money",
+  "sections_involved": [
+   "Order XXXVII CPC",
+   "Section 14 IBC"
+  ],
+  "judgment": "The appeal was dismissed as infructuous.",
+  "judgment_date": "14 June 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "None",
+  "_meta": {
+   "n_chars_sent": 5920,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 17.234105110168457,
+   "parse_failed": false
+  }
+ },
+ "doc_040": {
+  "judges": [
+   "C.T. Ravikumar",
+   "Rajesh Bindal"
+  ],
+  "lawyers": [
+   "Nishanth Patil",
+   "Ayush P. Shah",
+   "Vignesh Adithya S.",
+   "Ankolekar Gurudatta",
+   "Ashok Kumar Gupta II",
+   "Shankar Divate"
+  ],
+  "complainant": "Basavaraj",
+  "accused": "Indira and others",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 2886 of 2012",
+  "document_subtype": "Judgment",
+  "what_happened": "The respondents filed a suit for partition of ancestral property and later sought to amend the plaint to declare an earlier compromise decree null and void, citing oversight. The trial court dismissed the amendment, but the High Court allowed it. The appellant challenged this order, arguing the amendment was time‑barred and would prejudice his rights. The Supreme Court set aside the High Court order and dismissed the amendment application.",
+  "crime_or_issue": "Amendment of plaint",
+  "sections_involved": [
+   "Order VI r.17 CPC",
+   "Order XXIII r.3 CPC",
+   "Article 59 Limitation Act, 1963"
+  ],
+  "judgment": "The Supreme Court set aside the High Court's order allowing the amendment and dismissed the amendment application, awarding costs to the appellant.",
+  "judgment_date": "29 February 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Costs of ₹1,00,000 awarded to the appellant",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 22.452170848846436,
+   "parse_failed": false
+  }
+ },
+ "doc_042": {
+  "judges": [
+   "Abhay S. Oka",
+   "Augustine George Masih"
+  ],
+  "lawyers": [],
+  "complainant": "State of Gujarat & Ors.",
+  "accused": "Mafabhai Motibhai Sagar",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 4307 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "Mafabhai Motibhai Sagar was convicted of murder under Section 302 IPC read with Sections 147 and 148 and sentenced to life imprisonment. The State Government granted remission with four conditions, two of which were challenged as vague and arbitrary. The Supreme Court examined the legality of those conditions under Section 432(1) CrPC. It held that the condition requiring the convict to behave 'decently' was vague and struck it down, while clarifying the second condition and emphasizing natural‑justice requirements before cancelling remission.",
+  "crime_or_issue": "Validity of remission conditions",
+  "sections_involved": [
+   "Section 302 IPC",
+   "Section 147 IPC",
+   "Section 148 IPC",
+   "Section 432(1) CrPC",
+   "Section 473(1) BNSS"
+  ],
+  "judgment": "The Court struck down the vague 'behave decently' condition, clarified the second condition, and held that remission cannot be revoked without compliance with natural‑justice principles; the appeal was partly allowed.",
+  "judgment_date": "21 October 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Remission condition of 'behave decently' cancelled; remission otherwise upheld with clarified conditions.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 19.15192222595215,
+   "parse_failed": false
+  }
+ },
+ "doc_043": {
+  "judges": [
+   "Abhay S. Oka",
+   "Ujjal Bhuyan"
+  ],
+  "lawyers": [
+   "Abhinav Ramkrishna",
+   "Amit Lahoti",
+   "Anjali Chauhan",
+   "Samina Thakura",
+   "Harmeet Ruprah",
+   "Yashraj Singh Bundela",
+   "Surjeet Singh",
+   "Pratima Singh",
+   "Chanakya Baruah",
+   "Abhijeet Singh",
+   "Chitrangda Rastravara",
+   "Anirudh Singh",
+   "Aishwary Mishra",
+   "Dhananjai Shekhwat",
+   "Dashrath Singh",
+   "Anjali Sexena",
+   "Karan Singh Bhati"
+  ],
+  "complainant": "Prosecutrix (unnamed)",
+  "accused": "Shiv Pratap Singh Rana",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 1552 of 2023",
+  "document_subtype": "Judgment",
+  "what_happened": "The prosecutrix filed an FIR in 2018 alleging that the appellant had threatened to publish her photographs and coerced her into a relationship, later demanding money for marriage and committing rape and intimidation. The trial court framed charges under Sections 376(2)(n) and 506 IPC, but the appellant challenged the discharge order. The Supreme Court found contradictions in statements, lack of material evidence, and concluded the relationship was consensual, leading to quashing of the proceedings.",
+  "crime_or_issue": "Rape and intimidation",
+  "sections_involved": [
+   "Section 376(2)(n) IPC",
+   "Section 506 IPC",
+   "Section 90 IPC"
+  ],
+  "judgment": "The Supreme Court set aside and quashed the orders of the High Court and Sessions Judge, terminating the criminal proceedings.",
+  "judgment_date": "08 July 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Proceedings quashed; no penalty imposed",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 18.549724102020264,
+   "parse_failed": false
+  }
+ },
+ "doc_044": {
+  "judges": [
+   "J.B. Pardiwala",
+   "Ujjal Bhuyan"
+  ],
+  "lawyers": [
+   "M.S. Khan",
+   "Tripurari Ray",
+   "Balwant Singh Billowria",
+   "Anirudh Ray",
+   "Ms. Qusar Khan",
+   "Akshay Singh",
+   "Vivekanand Singh",
+   "Manu Shanker Mishra",
+   "Ms. Garima Prasad",
+   "Shaurya Sahay",
+   "Shobhit Dwivedi"
+  ],
+  "complainant": "Sheikh Javed Iqbal @ Ashfaq Ansari @ Javed Ansari (appellant)",
+  "accused": "State of Uttar Pradesh (respondent)",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 2790 of 2024",
+  "document_subtype": "Supreme Court Judgment",
+  "what_happened": "The appellant, an under‑trial prisoner charged under Sections 489B and 489C of the IPC and Section 16 of the Unlawful Activities (Prevention) Act, had been in custody for more than nine years. The High Court denied his bail application. The Supreme Court examined the constitutional right to a speedy trial under Article 21 and held that bail cannot be denied merely because the charges are serious. Consequently, the Supreme Court set aside the High Court's order and granted bail with conditions.",
+  "crime_or_issue": "Denial of bail for serious offences",
+  "sections_involved": [
+   "Section 489B IPC",
+   "Section 489C IPC",
+   "Section 16 UAPA",
+   "Section 439 Cr.P.C."
+  ],
+  "judgment": "The Supreme Court set aside the High Court's order denying bail and granted bail to the appellant subject to specified conditions.",
+  "judgment_date": "18 July 2024",
+  "judgment_outcome": "Bail Granted",
+  "penalty_or_relief": "Release on bail with conditions: passport impoundment, residence reporting, regular court appearances, fortnightly police station attendance, and non‑tampering with evidence or witnesses.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.53037691116333,
+   "parse_failed": false
+  }
+ },
+ "doc_045": {
+  "judges": [
+   "Vikram Nath",
+   "Rajesh Bindal"
+  ],
+  "lawyers": [
+   "Haraprasad Sahu",
+   "Sushant Kumar Mallik",
+   "Pranaya Kumar Mohapatra",
+   "Ashok Parija",
+   "Basant R.",
+   "Prakash Ranjan Nayak",
+   "Balaram Nayak",
+   "Sibashish Misra"
+  ],
+  "complainant": "Kusha Duruka",
+  "accused": "State of Odisha",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No.303 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellant filed multiple bail applications in a case under the NDPS Act. The High Court granted bail to a co-accused but dismissed the appellant's first bail application. The appellant later filed a second bail application without disclosing the earlier dismissal or the pending SLP. The Supreme Court examined the requirement to disclose prior bail applications and the conduct of the appellant, ultimately dismissing the appeal.",
+  "crime_or_issue": "Non-disclosure in bail applications",
+  "sections_involved": [
+   "Narcotic Drugs and Psychotropic Substances Act, 1985",
+   "Code of Criminal Procedure, 1973"
+  ],
+  "judgment": "The appeal was dismissed as infructuous and the appellant was ordered to pay a token cost of ₹10,000.",
+  "judgment_date": "19 January 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Cost of ₹10,000 imposed on the appellant",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 18.301950216293335,
+   "parse_failed": false
+  }
+ },
+ "doc_047": {
+  "judges": [
+   "Hima Kohli",
+   "Sandeep Mehta"
+  ],
+  "lawyers": [
+   "C.M. Angadi",
+   "Rameshwar Prasad Goyal",
+   "Arvind Gupta",
+   "Anil Kumar Sahu",
+   "Mohit Bidhuri",
+   "Mrs. Suman Sharma",
+   "Kanav Bhardwaj",
+   "Sunil Kumar Roy"
+  ],
+  "complainant": "Meenakshi (mother of the deceased)",
+  "accused": "The Oriental Insurance Co. Ltd.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 8473 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellant, mother of a deceased road accident victim, claimed compensation under the Motor Vehicles Act. The High Court had reduced the compensation by excluding house rent allowance, flexible benefit plan, and provident fund contributions from the deceased's basic salary and had deducted income tax. The Supreme Court held that those components must be included in the basic salary for calculating future prospects, though the tax deduction was proper, and re‑assessed the compensation accordingly.",
+  "crime_or_issue": "Compensation under Motor Vehicles Act",
+  "sections_involved": [
+   "Motor Vehicles Act, 1988"
+  ],
+  "judgment": "The Supreme Court reversed the High Court's order, directed inclusion of perquisites in salary, upheld tax deduction, and ordered a re‑assessment of compensation.",
+  "judgment_date": "23 July 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Compensation of ₹93,66,272 awarded to the appellant",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.83175826072693,
+   "parse_failed": false
+  }
+ },
+ "doc_048": {
+  "judges": [
+   "A.S. Bopanna",
+   "Sudhanshu Dhulia"
+  ],
+  "lawyers": [
+   "Ashish Kumar Tiwari",
+   "Birender Bikram",
+   "Samar Vijay Singh",
+   "Keshav Mittal",
+   "Ms. Sabarni Som",
+   "Fateh Singh",
+   "M. K. Dua",
+   "Shantanu Sagar",
+   "Anil Kumar",
+   "Gunjesh Ranjan"
+  ],
+  "complainant": "Respondent No.2 (complainant)",
+  "accused": "Raj Reddy Kallem",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 2210 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellant was convicted under Section 138 of the Negotiable Instruments Act and faced FIRs under Sections 406, 420 and 120B IPC. The parties attempted to compound the offence, but the complainant refused consent despite repayment and interest. The Supreme Court held that consent cannot be forced and, considering the circumstances, quashed the conviction and all pending criminal proceedings, ordering the return of demand drafts to the complainant.",
+  "crime_or_issue": "Compounding of NI Act 138",
+  "sections_involved": [
+   "Section 138 Negotiable Instruments Act",
+   "Section 406 IPC",
+   "Section 420 IPC",
+   "Section 120B IPC",
+   "Section 147 Negotiable Instruments Act"
+  ],
+  "judgment": "Appeal allowed; conviction and sentence set aside; all pending criminal proceedings quashed; demand drafts of Rs.30 lacs to be handed over to complainant.",
+  "judgment_date": "08 April 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Quashing of conviction and all pending appeals; relief of Rs.30 lakh demand drafts to be returned to complainant.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.259982109069824,
+   "parse_failed": false
+  }
+ },
+ "doc_049": {
+  "judges": [
+   "Sandeep Mehta",
+   "R. Mahadevan",
+   "Sandeep Mehta"
+  ],
+  "lawyers": [
+   "Gaurav Agrawal",
+   "C. George Thomas",
+   "Vikramjit Bannerjee",
+   "Rupesh Kumar",
+   "Manish Kumar",
+   "Chandan Kumar",
+   "Raj Bahadur Yadav",
+   "Nachiketa Joshi",
+   "Rajesh Kr Singh",
+   "Sushma Verma",
+   "Priya Mishra"
+  ],
+  "complainant": "Jagdish Prasad Singh",
+  "accused": "State of Bihar and Others",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 1635 of 2013",
+  "document_subtype": "Supreme Court Judgment",
+  "what_happened": "The appellant, a former senior marketing officer, was promoted in 1991 and later had his pay scale reduced by a 1999 Government Resolution, with a demand to recover excess salary. The appellant challenged the reduction, arguing it violated the protection for promotions before 31-12-1995 and natural justice. The High Court upheld the reduction, but the Supreme Court found the order illegal and arbitrary. The Supreme Court quashed the reduction and ordered restoration of the appellant's pension.",
+  "crime_or_issue": "Illegal pay scale reduction",
+  "sections_involved": [],
+  "judgment": "The order reducing the appellant's pay scale and directing recovery of excess salary was quashed; the appellant's pension was to be paid at the higher scale and any recovered amount to be reimbursed with interest.",
+  "judgment_date": "08 August 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Restoration of pension at Rs.6500-10500 scale and reimbursement of recovered amount with interest",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 22.14381217956543,
+   "parse_failed": false
+  }
+ },
+ "doc_050": {
+  "judges": [
+   "J.B. Pardiwala",
+   "Ujjal Bhuyan"
+  ],
+  "lawyers": [
+   "Sherali S. Khan",
+   "Sushant Kumar Yadav",
+   "Ankur Yadav",
+   "Abhikalp Pratap Singh",
+   "Siddharth Dharmadhikari",
+   "Aaditya Aniruddha Pande",
+   "Bharat Bagla",
+   "Aagam Kaur",
+   "Aditya Krishna",
+   "Preet S. Phanse",
+   "Yamini Singh",
+   "Adarsh Dubey",
+   "Kartikey",
+   "Shubhendu Anand",
+   "Siddharth Sinha",
+   "Madhav Sinhal",
+   "Amit Sharma B",
+   "Arvind Kumar Sharma"
+  ],
+  "complainant": "State of Maharashtra",
+  "accused": "Javed Gulam Nabi Shaikh",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 2787 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellant was arrested in February 2020 with 1,193 counterfeit Rs 2,000 notes and charged under Sections 489B, 489C, 120B and 34 of the IPC and the Unlawful Activities (Prevention) Act. He remained in custody for four years without charges being framed, and the High Court denied bail. The Supreme Court examined the denial, emphasizing the right to a speedy trial under Article 21, and set aside the High Court order.",
+  "crime_or_issue": "Bail denial under UAPA",
+  "sections_involved": [
+   "Section 489B IPC",
+   "Section 489C IPC",
+   "Section 120B IPC",
+   "Section 34 IPC",
+   "UAPA 1967",
+   "NIA Act 2008"
+  ],
+  "judgment": "The appeal was allowed; the High Court's order denying bail was set aside and the appellant was granted bail with conditions.",
+  "judgment_date": "03 July 2024",
+  "judgment_outcome": "Bail Granted",
+  "penalty_or_relief": "Release on bail subject to conditions: not leave Mumbai and report to NIA office or police station every fifteen days.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 22.26465392112732,
+   "parse_failed": false
+  }
+ },
+ "doc_052": {
+  "judges": [
+   "Hima Kohli",
+   "Ahsanuddin Amanullah"
+  ],
+  "lawyers": [
+   "Shreeyash U. Lalit",
+   "Ansar Ahmad Chaudhary",
+   "Md. Anas Chaudhary",
+   "Ms. Shehla Chaudhary",
+   "Pulkit Agarwal",
+   "Vikas Kumar",
+   "Mohammad Asim Khan",
+   "Shoaib Ahmad Khan",
+   "Faiy"
+  ],
+  "complainant": "Ajwar",
+  "accused": "Waseem and Another",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 2639 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The complainant alleged that the accused fired indiscriminately at him and his two sons, killing the sons and injuring a nephew. The High Court had earlier granted regular bail to the accused under Section 439(1) CrPC. The Supreme Court examined the bail order, noting serious allegations, prior criminal history, and threats to witnesses, and found the bail grant unjustified.",
+  "crime_or_issue": "Bail grant under s.439 CrPC",
+  "sections_involved": [
+   "Section 439(1) CrPC",
+   "Section 340 CrPC"
+  ],
+  "judgment": "The Supreme Court quashed and set aside the High Court's bail orders, directing the accused to surrender within two weeks.",
+  "judgment_date": "17 May 2024",
+  "judgment_outcome": "Bail Rejected",
+  "penalty_or_relief": "Accused ordered to surrender; bail denied",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 22.93489909172058,
+   "parse_failed": false
+  }
+ },
+ "doc_053": {
+  "judges": [
+   "Pamidighantam Sri Narasimha",
+   "Aravind Kumar"
+  ],
+  "lawyers": [],
+  "complainant": "Naresh Chandra Agrawal",
+  "accused": "The Institute of Chartered Accountants of India and Others",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 4672 of 2012",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "Naresh Chandra Agrawal filed a writ petition challenging Rule 9(3)(b) of the Chartered Accountants’ (Procedure of Investigation of Professional and Other Misconduct and Conduct of Cases) Rules, 2007, alleging it was ultra vires the Chartered Accountants’ (Amendment) Act, 2006. The issue was whether the Central Government had the power to make such a rule under Section 29A. The Supreme Court examined the scope of delegated legislative power and held that the rule was within the general delegation of power and consistent with the Act’s purpose.",
+  "crime_or_issue": "Validity of Rule 9(3)(b)",
+  "sections_involved": [
+   "Section 21A(4) IPC",
+   "Section 29A(1) IPC",
+   "Section 29A(2)(c) IPC"
+  ],
+  "judgment": "The appeal was dismissed; the rule was upheld as intra vires.",
+  "judgment_date": "08 February 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "No costs awarded",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 16.91591715812683,
+   "parse_failed": false
+  }
+ },
+ "doc_055": {
+  "judges": [
+   "C.T. Ravikumar",
+   "Sanjay Karol"
+  ],
+  "lawyers": [],
+  "complainant": "P. Manikandan",
+  "accused": "Central Bureau of Investigation and others",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 5478 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The trial court convicted the appellant under sections 364A and 302 IPC and sentenced him to death. The High Court acquitted him, citing reasonable doubt, but then ordered a de‑novo investigation by the CBI on the same facts. The Supreme Court held that such re‑investigation violated the principle of double jeopardy and Article 20(2), quashing the High Court's direction and reinstating the acquittal.",
+  "crime_or_issue": "Double jeopardy / re‑investigation",
+  "sections_involved": [
+   "Section 364A IPC",
+   "Section 302 IPC",
+   "Section 386 CrPC",
+   "Article 20(2) Constitution of India"
+  ],
+  "judgment": "The Supreme Court set aside the High Court's order for re‑investigation, upheld the acquittal, and quashed all subsequent proceedings.",
+  "judgment_date": "19 December 2024",
+  "judgment_outcome": "Acquitted",
+  "penalty_or_relief": "Acquittal of all charges",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 17.799530029296875,
+   "parse_failed": false
+  }
+ },
+ "doc_056": {
+  "judges": [
+   "B.V. Nagarathna",
+   "Ujjal Bhuyan"
+  ],
+  "lawyers": [],
+  "complainant": "Lucknow Nagar Nigam & Others",
+  "accused": "Kohli Brothers Colour Lab. Pvt. Ltd. & Others",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 2878 of 2024",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "The dispute concerned whether enemy property vested in the Custodian under the Enemy Property Act, 1968 becomes Union property and is exempt from municipal taxes under Article 285 of the Constitution. The Supreme Court held that the Custodian holds the property only as a trustee, not as an owner, so the property does not become Union property and remains liable to tax. Consequently, the High Court's order exempting the lessee from tax was set aside, and the municipal authority was directed to levy taxes.",
+  "crime_or_issue": "enemy property tax liability",
+  "sections_involved": [
+   "Enemy Property Act, 1968",
+   "Article 285 Constitution of India",
+   "UP Municipal Corporation Adhiniyam, 1959",
+   "Enemy Property Rules, 2015 Rule 15"
+  ],
+  "judgment": "The appeal was allowed; the High Court order exempting the respondent from municipal taxes was set aside, and the municipal corporation was entitled to levy and collect property, water, sewerage and other local taxes from the fiscal year 2024-2025 onward.",
+  "judgment_date": "22 February 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Municipal corporation may levy and collect property tax, water tax, sewerage charges and other local taxes on the enemy property; no refund of previously paid taxes.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.03783416748047,
+   "parse_failed": false
+  }
+ },
+ "doc_057": {
+  "judges": [
+   "Dr Dhananjaya Y Chandrachud",
+   "J.B. Pardiwala",
+   "Manoj Misra"
+  ],
+  "lawyers": [],
+  "complainant": "GLAS Trust Company LLC",
+  "accused": "BYJU Raveendran & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 9986 of 2024",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "GLAS Trust Company LLC appealed against an NCLAT order that approved a settlement between BCCI (operational creditor) and the corporate debtor, bypassing the statutory procedure for withdrawal of the Corporate Insolvency Resolution Process (CIRP). The appellant argued lack of locus standi and procedural violations, including alleged fund round‑tripping and pending investigations. The Supreme Court examined the applicability of Section 62 of the IBC and the NCLAT's use of inherent powers under Rule 11, finding the NCLAT had erred. The Court set aside the NCLAT judgment and directed escrow of the disputed amount.",
+  "crime_or_issue": "Insolvency settlement procedure",
+  "sections_involved": [
+   "Section 62 IBC",
+   "Section 12A IBC",
+   "Rule 11 NCLAT Rules 2016",
+   "Regulation 30A CIRP Regulations 2016"
+  ],
+  "judgment": "The appeal was allowed; the NCLAT's order approving the settlement was set aside and the matter was directed to be dealt with under the proper CIRP withdrawal procedure.",
+  "judgment_date": "23 October 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Settlement approval set aside; Rs 158 crore (plus interest) to be kept in escrow by the Committee of Creditors pending further developments.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 18.442877054214478,
+   "parse_failed": false
+  }
+ },
+ "doc_058": {
+  "judges": [
+   "B.R. Gavai",
+   "K.V. Viswanathan"
+  ],
+  "lawyers": [
+   "Dama Seshadri Naidu",
+   "Gaurav Agarwal",
+   "Rajiv Yadav",
+   "Nishant Bhatia",
+   "Vivek Singh",
+   "Shivali Chaudhary",
+   "R Chandrachud",
+   "Ramesh Allanki",
+   "Aruna Gupta",
+   "Syed Ahmed Naqvi",
+   "Siddhant Buxy",
+   "Rupinder Kaur",
+   "Vansh Verma",
+   "Yash Gupt",
+   "Rabin Majumder",
+   "Vikramjeet Banerjee",
+   "A.S.G.",
+   "Mukesh Kumar Maroria",
+   "Bani Dikshit",
+   "Priyanka Das",
+   "B K Satija",
+   "Ayush Anand",
+   "Vimla Sinha",
+   "Devina Sehgal",
+   "Vineet George",
+   "Brijesh Kumar Tamber",
+   "Vinay Singh Bist",
+   "Prateek Kushwaha",
+   "Arani Mukherjee",
+   "Yashu Rustagi",
+   "Sahas Bhasin",
+   "Himanshu Munshi",
+   "Anitesh Choudhary",
+   "Siddhant Munshi"
+  ],
+  "complainant": "State of Telangana",
+  "accused": "K. Bharthi Devi and Anr.",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 4113 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellants, who were borrowers in a loan transaction with Indian Bank, settled the dispute by paying a one‑time settlement amount of Rs.3.80 crore. The bank closed the loan account and the matter was resolved before the Debts Recovery Tribunal. The CBI had filed a chargesheet alleging offences under the IPC and Prevention of Corruption Act, but the High Court dismissed the petition to quash the chargesheet. The Supreme Court examined whether the case, having a predominantly civil character, should be quashed.",
+  "crime_or_issue": "Loan settlement civil dispute",
+  "sections_involved": [
+   "Section 482 CrPC",
+   "Section 120-B IPC",
+   "Section 420 IPC",
+   "Section 409 IPC",
+   "Section 467 IPC",
+   "Section 468 IPC",
+   "Section 471 IPC",
+   "Section 13(1)(d) PC Act",
+   "Section 13(2) PC Act"
+  ],
+  "judgment": "The Supreme Court allowed the appeal, quashed the High Court's order and set aside the criminal proceedings against the appellants.",
+  "judgment_date": "03 October 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Quashing of criminal proceedings (chargesheet) against the appellants",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.67606806755066,
+   "parse_failed": false
+  }
+ },
+ "doc_059": {
+  "judges": [
+   "J. B. Pardiwala",
+   "Manoj Misra"
+  ],
+  "lawyers": [],
+  "complainant": "M/s Al-Can Export Pvt. Ltd.",
+  "accused": "Prestige H.M. Polycontainers Ltd. & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 7254 of 2024",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "The Tahsildar auctioned land owned by respondent No.1 before the mandatory 30‑day notice period expired and issued the sale certificate on the same day, violating Sections 194, 212 and 208 of the Maharashtra Land Revenue Code. The appellant purchased the property and took possession before the sale was confirmed and before the cheque was realized. The High Court upheld the auction, but the Supreme Court found gross procedural violations and ordered the appellant to deposit Rs 4 crore with respondent No.6 to settle liabilities, failing which the property would be re‑auctioned.",
+  "crime_or_issue": "Illegal auction procedures",
+  "sections_involved": [
+   "Section 194 Maharashtra Land Revenue Code",
+   "Section 212 Maharashtra Land Revenue Code",
+   "Section 208 Maharashtra Land Revenue Code",
+   "Order XXI r.90 CPC",
+   "Article 226 Constitution of India"
+  ],
+  "judgment": "Both appeals partly allowed; the Supreme Court affirmed the High Court judgment but directed the appellant to deposit Rs 4 crore with respondent No.6 within six months, otherwise the property will be taken over and re‑auctioned.",
+  "judgment_date": "09 July 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Deposit of Rs 4 crore as full and final settlement; failure to pay leads to loss of possession and fresh auction",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.123714208602905,
+   "parse_failed": false
+  }
+ },
+ "doc_060": {
+  "judges": [
+   "Dr. Dhananjaya Y Chandrachud",
+   "J. B. Pardiwala",
+   "Manoj Misra"
+  ],
+  "lawyers": [],
+  "complainant": "All India Judges Association",
+  "accused": "Union of India & Ors",
+  "court": "Supreme Court of India",
+  "case_number": "Writ Petition (Civil) No 643 of 2015",
+  "document_subtype": "Writ Petition (Civil) judgment",
+  "what_happened": "The All India Judges Association filed a writ petition seeking approval of various allowances recommended by the Second National Judicial Pay Commission for serving and retired judicial officers. The petition raised objections that the recommendations would increase financial burden and that state rules should govern allowances. The Supreme Court examined the recommendations, accepted most of them, and directed implementation, including payment of arrears by a specified date.",
+  "crime_or_issue": "Judicial service allowances",
+  "sections_involved": [],
+  "judgment": "The Court accepted the majority of the SNJPC recommendations, directed the formation of service committees in each High Court, and ordered disbursement of arrears of salary, pension and allowances by 29 February 2024, with compliance reports due by 7 April 2024.",
+  "judgment_date": "04 January 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Implementation of approved allowances and payment of arrears of salary, pension and allowances to judicial officers, retired officers and family pensioners by 29 February 2024",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 17.646569967269897,
+   "parse_failed": false
+  }
+ }
+}

@@ -1,0 +1,241 @@
+=== 2026-11-06 10:49:05 start: model=openai/gpt-oss-120b max_tokens=6000 effort=low stop_at_daily=0
+[regex] 1/48 doc_002 
+[regex] 2/48 doc_003 
+[regex] 3/48 doc_004 
+[regex] 4/48 doc_005 
+[regex] 5/48 doc_006 
+[regex] 6/48 doc_007 
+[regex] 7/48 doc_008 
+[regex] 8/48 doc_009 
+[regex] 9/48 doc_010 
+[regex] 10/48 doc_014 
+[regex] 11/48 doc_015 
+[regex] 12/48 doc_016 
+[regex] 13/48 doc_018 
+[regex] 14/48 doc_019 
+[regex] 15/48 doc_021 
+[regex] 16/48 doc_022 
+[regex] 17/48 doc_023 
+[regex] 18/48 doc_024 
+[regex] 19/48 doc_026 
+[regex] 20/48 doc_027 
+[regex] 21/48 doc_028 
+[regex] 22/48 doc_029 
+[regex] 23/48 doc_030 
+[regex] 24/48 doc_032 
+[regex] 25/48 doc_033 
+[regex] 26/48 doc_034 
+[regex] 27/48 doc_035 
+[regex] 28/48 doc_036 
+[regex] 29/48 doc_037 
+[regex] 30/48 doc_038 
+[regex] 31/48 doc_039 
+[regex] 32/48 doc_040 
+[regex] 33/48 doc_042 
+[regex] 34/48 doc_043 
+[regex] 35/48 doc_044 
+[regex] 36/48 doc_045 
+[regex] 37/48 doc_047 
+[regex] 38/48 doc_048 
+[regex] 39/48 doc_049 
+[regex] 40/48 doc_050 
+[regex] 41/48 doc_052 
+[regex] 42/48 doc_053 
+[regex] 43/48 doc_055 
+[regex] 44/48 doc_056 
+[regex] 45/48 doc_057 
+[regex] 46/48 doc_058 
+[regex] 47/48 doc_059 
+[regex] 48/48 doc_060 
+regex: macro=0.592  failed_calls=0
+[llm_truncated] 1/48 doc_002 
+[llm_truncated] 2/48 doc_003 
+[llm_truncated] 3/48 doc_004 
+[llm_truncated] 4/48 doc_005 
+[llm_truncated] 5/48 doc_006 
+[llm_truncated] 6/48 doc_007 
+[llm_truncated] 7/48 doc_008 
+[llm_truncated] 8/48 doc_009 
+[llm_truncated] 9/48 doc_010 
+[llm_truncated] 10/48 doc_014 
+[llm_truncated] 11/48 doc_015 
+[llm_truncated] 12/48 doc_016 
+[llm_truncated] 13/48 doc_018 
+[llm_truncated] 14/48 doc_019 
+[llm_truncated] 15/48 doc_021 
+[llm_truncated] 16/48 doc_022 
+[llm_truncated] 17/48 doc_023 
+[llm_truncated] 18/48 doc_024 
+[llm_truncated] 19/48 doc_026 
+[llm_truncated] 20/48 doc_027 
+[llm_truncated] 21/48 doc_028 
+[llm_truncated] 22/48 doc_029 
+[llm_truncated] 23/48 doc_030 
+[llm_truncated] 24/48 doc_032 
+[llm_truncated] 25/48 doc_033 
+[llm_truncated] 26/48 doc_034 
+[llm_truncated] 27/48 doc_035 
+[llm_truncated] 28/48 doc_036 
+[llm_truncated] 29/48 doc_037 
+[llm_truncated] 30/48 doc_038 
+[llm_truncated] 31/48 doc_039 
+[llm_truncated] 32/48 doc_040 
+[llm_truncated] 33/48 doc_042 
+[llm_truncated] 34/48 doc_043 
+[llm_truncated] 35/48 doc_044 
+[llm_truncated] 36/48 doc_045 
+[llm_truncated] 37/48 doc_047 
+[llm_truncated] 38/48 doc_048 
+[llm_truncated] 39/48 doc_049 
+[llm_truncated] 40/48 doc_050 
+[llm_truncated] 41/48 doc_052 
+[llm_truncated] 42/48 doc_053 
+[llm_truncated] 43/48 doc_055 
+[llm_truncated] 44/48 doc_056 
+[llm_truncated] 45/48 doc_057 
+[llm_truncated] 46/48 doc_058 
+[llm_truncated] 47/48 doc_059 
+[llm_truncated] 48/48 doc_060 
+llm_truncated: macro=0.755  failed_calls=0
+[llm_chunked] 1/48 doc_002 
+[llm_chunked] 2/48 doc_003 
+[llm_chunked] 3/48 doc_004 
+[llm_chunked] 4/48 doc_005 
+[llm_chunked] 5/48 doc_006 
+rate limit: waiting 715s, then retrying (nothing is lost)
+[llm_chunked] 6/48 doc_007 
+rate limit: waiting 685s, then retrying (nothing is lost)
+rate limit: waiting 907s, then retrying (nothing is lost)
+rate limit: waiting 879s, then retrying (nothing is lost)
+=== 2026-11-06 12:02:39 start: model=openai/gpt-oss-120b max_tokens=6000 effort=low stop_at_daily=1
+regex: macro=0.592  failed_calls=0
+llm_truncated: macro=0.755  failed_calls=0
+[llm_chunked] 7/48 doc_008 
+[llm_chunked] 8/48 doc_009 
+[llm_chunked] 9/48 doc_010 
+[llm_chunked] 10/48 doc_014 
+[llm_chunked] 11/48 doc_015 
+[llm_chunked] 12/48 doc_016 
+[llm_chunked] 13/48 doc_018 
+[llm_chunked] 14/48 doc_019 
+[llm_chunked] 15/48 doc_021 
+[llm_chunked] 16/48 doc_022 
+[llm_chunked] 17/48 doc_023 
+[llm_chunked] 18/48 doc_024 
+
+STOPPED at llm_chunked 19/48 doc_026: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6qqsbhfe3qr77g4zz1nc3f3` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198527, Requested 2466. Please try again in 7m8.976s. Need more tokens? Upgrade to Dev Tie
+Nothing is lost: finished documents and answered windows are saved. Run the same command again later.
+=== 2026-11-06 12:26:59 end (exit code 2; 0 = finished, 2 = stopped at a limit, run again later)
+=== 2026-11-06 12:32:03 start: model=openai/gpt-oss-120b max_tokens=6000 effort=low stop_at_daily=1
+rate limit: waiting 3s, then retrying (nothing is lost)
+regex: macro=0.592  failed_calls=0
+llm_truncated: macro=0.755  failed_calls=0
+[llm_chunked] 19/48 doc_026 
+[llm_chunked] 20/48 doc_027 
+rate limit: waiting 3s, then retrying (nothing is lost)
+[llm_chunked] 21/48 doc_028 
+[llm_chunked] 22/48 doc_029 
+[llm_chunked] 23/48 doc_030 
+[llm_chunked] 24/48 doc_032 
+[llm_chunked] 25/48 doc_033 
+[llm_chunked] 26/48 doc_034 
+[llm_chunked] 27/48 doc_035 
+[llm_chunked] 28/48 doc_036 
+[llm_chunked] 29/48 doc_037 
+[llm_chunked] 30/48 doc_038 
+[llm_chunked] 31/48 doc_039 
+[llm_chunked] 32/48 doc_040 
+[llm_chunked] 33/48 doc_042 
+[llm_chunked] 34/48 doc_043 
+
+STOPPED at llm_chunked 35/48 doc_044: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6qse46zesjrynket104nbpv` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198877, Requested 2077. Please try again in 6m52.128s. Need more tokens? Upgrade to Dev Ti
+Nothing is lost: finished documents and answered windows are saved. Run the same command again later.
+=== 2026-11-06 12:56:26 end (exit code 2; 0 = finished, 2 = stopped at a limit, run again later)
+=== 2026-11-06 14:57:37 start: model=openai/gpt-oss-120b max_tokens=6000 effort=low stop_at_daily=1
+regex: macro=0.592  failed_calls=0
+llm_truncated: macro=0.755  failed_calls=0
+[llm_chunked] 35/48 doc_044 
+[llm_chunked] 36/48 doc_045 
+[llm_chunked] 37/48 doc_047 
+[llm_chunked] 38/48 doc_048 
+[llm_chunked] 39/48 doc_049 
+[llm_chunked] 40/48 doc_050 
+[llm_chunked] 41/48 doc_052 
+[llm_chunked] 42/48 doc_053 
+[llm_chunked] 43/48 doc_055 
+rate limit: waiting 2s, then retrying (nothing is lost)
+[llm_chunked] 44/48 doc_056 
+rate limit: waiting 5s, then retrying (nothing is lost)
+
+STOPPED at llm_chunked 45/48 doc_057: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6r2wqv2ea0t5ahhf1haxe0q` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198157, Requested 2796. Please try again in 6m51.696s. Need more tokens? Upgrade to Dev Ti
+Nothing is lost: finished documents and answered windows are saved. Run the same command again later.
+=== 2026-11-06 15:21:59 end (exit code 2; 0 = finished, 2 = stopped at a limit, run again later)
+=== 2026-11-06 15:25:41 start: model=openai/gpt-oss-120b max_tokens=6000 effort=low stop_at_daily=1
+regex: macro=0.592  failed_calls=0
+llm_truncated: macro=0.755  failed_calls=0
+[llm_chunked] 45/48 doc_057 
+[llm_chunked] 46/48 doc_058 
+[llm_chunked] 47/48 doc_059 
+rate limit: waiting 8s, then retrying (nothing is lost)
+[llm_chunked] 48/48 doc_060 
+llm_chunked: macro=0.674  failed_calls=0
+[llm_chunked_v2] 1/48 doc_002 
+[llm_chunked_v2] 2/48 doc_003 
+[llm_chunked_v2] 3/48 doc_004 
+[llm_chunked_v2] 4/48 doc_005 
+[llm_chunked_v2] 5/48 doc_006 
+[llm_chunked_v2] 6/48 doc_007 
+[llm_chunked_v2] 7/48 doc_008 
+[llm_chunked_v2] 8/48 doc_009 
+[llm_chunked_v2] 9/48 doc_010 
+[llm_chunked_v2] 10/48 doc_014 
+[llm_chunked_v2] 11/48 doc_015 
+[llm_chunked_v2] 12/48 doc_016 
+[llm_chunked_v2] 13/48 doc_018 
+[llm_chunked_v2] 14/48 doc_019 
+[llm_chunked_v2] 15/48 doc_021 
+[llm_chunked_v2] 16/48 doc_022 
+[llm_chunked_v2] 17/48 doc_023 
+[llm_chunked_v2] 18/48 doc_024 
+[llm_chunked_v2] 19/48 doc_026 
+[llm_chunked_v2] 20/48 doc_027 
+[llm_chunked_v2] 21/48 doc_028 
+[llm_chunked_v2] 22/48 doc_029 
+[llm_chunked_v2] 23/48 doc_030 
+[llm_chunked_v2] 24/48 doc_032 
+[llm_chunked_v2] 25/48 doc_033 
+[llm_chunked_v2] 26/48 doc_034 
+[llm_chunked_v2] 27/48 doc_035 
+[llm_chunked_v2] 28/48 doc_036 
+[llm_chunked_v2] 29/48 doc_037 
+[llm_chunked_v2] 30/48 doc_038 
+[llm_chunked_v2] 31/48 doc_039 
+[llm_chunked_v2] 32/48 doc_040 
+[llm_chunked_v2] 33/48 doc_042 
+[llm_chunked_v2] 34/48 doc_043 
+[llm_chunked_v2] 35/48 doc_044 
+[llm_chunked_v2] 36/48 doc_045 
+[llm_chunked_v2] 37/48 doc_047 
+[llm_chunked_v2] 38/48 doc_048 
+[llm_chunked_v2] 39/48 doc_049 
+[llm_chunked_v2] 40/48 doc_050 
+[llm_chunked_v2] 41/48 doc_052 
+[llm_chunked_v2] 42/48 doc_053 
+[llm_chunked_v2] 43/48 doc_055 
+[llm_chunked_v2] 44/48 doc_056 
+[llm_chunked_v2] 45/48 doc_057 
+[llm_chunked_v2] 46/48 doc_058 
+[llm_chunked_v2] 47/48 doc_059 
+[llm_chunked_v2] 48/48 doc_060 
+llm_chunked_v2: macro=0.761  failed_calls=0
+
+Wrote eval_out_test/results__openai_gpt-oss-120b.md
+=== 2026-11-06 15:39:24 end (exit code 0; 0 = finished, 2 = stopped at a limit, run again later)
+=== 2026-11-06 18:44:39 start: model=openai/gpt-oss-120b max_tokens=6000 effort=low stop_at_daily=1
+regex: macro=0.592  failed_calls=0
+llm_truncated: macro=0.755  failed_calls=0
+llm_chunked: macro=0.674  failed_calls=0
+llm_chunked_v2: macro=0.761  failed_calls=0
+
+Wrote eval_out_test/results__openai_gpt-oss-120b.md
+=== 2026-11-06 18:44:41 end (exit code 0; 0 = finished, 2 = stopped at a limit, run again later)

@@ -57,6 +57,7 @@ def markdown_report(model: str, results: Dict[str, Any], diffs: Dict[str, Any]) 
     return "\n".join(L) + "\n"
 
 def main() -> None:
+    from .llm import DailyLimitReached
     ap = argparse.ArgumentParser()
     ap.add_argument("--docs", required=True); ap.add_argument("--gold", required=True)
     ap.add_argument("--model", default=os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile"))
@@ -77,9 +78,13 @@ def main() -> None:
     for s in a.systems.split(","):
         pf = out / "predictions" / f"{s}__{tag}.json"
         preds = json.load(open(pf)) if (a.resume and pf.exists()) else {}
+        preds = {k: v for k, v in preds.items() if 'error' not in v.get('_meta', {})}   # retry failed docs on --resume
         for i, d in enumerate(sorted(gold), 1):
             if d in preds: continue
             try: pred, meta = SYSTEMS[s](texts[d], model=a.model)
+            except DailyLimitReached as e:
+                print(f"\nSTOPPED at {s} {i}/{len(gold)} {d}: {str(e)[:300]}\nNothing is lost: finished documents and answered windows are saved. Run the same command again later.", flush=True)
+                sys.exit(2)
             except Exception as e:  # noqa: BLE001  record failures; do not drop them silently
                 from .extractors import DEFAULT
                 pred, meta = dict(DEFAULT), {"error": f"{type(e).__name__}: {e}"}
@@ -93,6 +98,10 @@ def main() -> None:
         print(f"{s}: macro={results[s]['macro_mean']:.3f}  failed_calls={n_err}")
     if "llm_truncated" in results and "llm_chunked" in results:
         diffs["chunked - truncated"] = M.paired_bootstrap(results["llm_chunked"]["doc_macro"], results["llm_truncated"]["doc_macro"])
+    if "llm_chunked_v2" in results and "llm_truncated" in results:
+        diffs["chunked_v2 - truncated"] = M.paired_bootstrap(results["llm_chunked_v2"]["doc_macro"], results["llm_truncated"]["doc_macro"])
+    if "llm_chunked_v2" in results and "llm_chunked" in results:
+        diffs["chunked_v2 - chunked"] = M.paired_bootstrap(results["llm_chunked_v2"]["doc_macro"], results["llm_chunked"]["doc_macro"])
     if "llm_truncated" in results and "regex" in results:
         diffs["truncated - regex"] = M.paired_bootstrap(results["llm_truncated"]["doc_macro"], results["regex"]["doc_macro"])
     (out / f"results__{tag}.md").write_text(markdown_report(a.model, results, diffs), encoding="utf-8")

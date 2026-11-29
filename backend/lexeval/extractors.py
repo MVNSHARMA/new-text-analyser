@@ -142,3 +142,61 @@ def llm_semantic(text: str, model: str, window_chars: int = 6000, **_):
 
 SYSTEMS: Dict[str, Callable] = {"regex": regex_only, "llm_truncated": llm_truncated, "llm_chunked": llm_chunked, "llm_semantic": llm_semantic}
 SUPPORTED_FIELDS = {"regex": {"case_number", "court", "complainant", "accused"}}  # others: all fields
+
+
+# ---- Added after the first dev run: keep every chunk's answer so merge rules can be compared WITHOUT new API calls.
+# ---- llm_chunked below replaces the earlier definition; the only difference is that it also stores "chunk_results".
+def merge_chunk_results_v2(results: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Same as merge_chunk_results, except judgment_date = the FIRST chunk whose date is complete and parseable
+    (day, month and year). Chunks often return partial dates ('2025-02-??', '2024') or dates of other events."""
+    from .metrics import parse_date
+    out = merge_chunk_results(results)
+    for r in results:
+        if not is_missing(r.get("judgment_date")) and parse_date(r["judgment_date"]):
+            out["judgment_date"] = r["judgment_date"]
+            break
+    return out
+
+def _chunked(text: str, model: str, merge, chunk_chars: int = 6000, overlap: int = 500):
+    chunks = split_chunks(text, chunk_chars, overlap)
+    results, lat, reported, failed = [], 0.0, None, 0
+    for c in chunks:
+        d, reported, l = _one_call(c, model)
+        lat += l
+        if d is None: failed += 1; continue
+        results.append(fill_defaults(d))
+    merged = merge(results) if results else dict(DEFAULT)
+    return merged, {"n_chars_sent": sum(map(len, chunks)), "calls": len(chunks), "model_reported": reported,
+                    "latency_s": lat, "chunks_failed": failed, "chunk_results": results}
+
+def llm_chunked(text: str, model: str, chunk_chars: int = 6000, overlap: int = 500, **_):
+    return _chunked(text, model, merge_chunk_results, chunk_chars, overlap)
+
+def llm_chunked_v2(text: str, model: str, chunk_chars: int = 6000, overlap: int = 500, **_):
+    return _chunked(text, model, merge_chunk_results_v2, chunk_chars, overlap)
+
+SYSTEMS["llm_chunked"] = llm_chunked
+SYSTEMS["llm_chunked_v2"] = llm_chunked_v2
+
+
+# ---- Added for the test run: every model answer is saved on disk, so a stop or a rate limit never wastes finished work.
+# ---- This definition replaces the earlier _one_call; the answers themselves are unchanged.
+import hashlib as _hashlib, json as _json, os as _os
+from pathlib import Path as _Path
+from . import llm as _llm
+
+def _one_call(text: str, model: str):
+    prompt = EXTRACTION_PROMPT + text
+    sig = "|".join([model, _os.environ.get("LEXEVAL_MAX_TOKENS", "1500"), _os.environ.get("LEXEVAL_REASONING_EFFORT", ""), prompt])
+    cdir = _Path(_os.environ.get("LEXEVAL_CACHE", "eval_cache")) / "calls"
+    cdir.mkdir(parents=True, exist_ok=True)
+    f = cdir / (_hashlib.sha256(sig.encode("utf-8")).hexdigest() + ".json")
+    if f.exists():
+        c = _json.loads(f.read_text(encoding="utf-8"))
+        return c["parsed"], c["reported"], 0.0
+    raw, reported, lat = complete(prompt, model)
+    parsed = parse_json(raw)
+    if _llm.LAST.get("finish_reason") != "length":     # never save an answer that was cut off
+        f.write_text(_json.dumps({"parsed": parsed, "reported": reported, "raw": raw,
+                                  "finish_reason": _llm.LAST.get("finish_reason")}, ensure_ascii=False), encoding="utf-8")
+    return parsed, reported, lat

@@ -1,0 +1,491 @@
+{
+ "doc_001": {
+  "judges": [
+   "Abhay S. Oka",
+   "Ujjal Bhuyan"
+  ],
+  "lawyers": [
+   "Vijay Aggarwal",
+   "Nagesh Behl",
+   "Animesh Rajoriya",
+   "Barkha Rastogi",
+   "Rhythm Aggarwal",
+   "Vishal Gaurav",
+   "Somesh Chandra Jha",
+   "Shekhar Pathak",
+   "Saurabh Nagar",
+   "Ashish Arya",
+   "Suryaprakash V. Raju",
+   "A.S.G.",
+   "Annam Venkatesh",
+   "Zoheb Hussain",
+   "Samrat Goswami",
+   "Arvind Kumar Sharma",
+   "Aditi Singh",
+   "Anushka Gupta",
+   "Anand Kirti",
+   "Vismaya Bansal",
+   "Geeta Bajaj",
+   "Rajesh Batra",
+   "Sonia Kukreja",
+   "Prabhas Bajaj",
+   "Ansh Singh Luthra",
+   "Gurpreet Singh Parwanda",
+   "Hemant Shah",
+   "Harshit Sethi",
+   "Pallav Srivastav",
+   "Mansi Tripathi",
+   "Kartik Yadav",
+   "Sahil Sharma"
+  ],
+  "complainant": "Enforcement Directorate",
+  "accused": "Kushal Kumar Agarwal",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 2749 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "A complaint under Section 44(1)(b) of the PMLA was filed against Kushal Kumar Agarwal. The Special Judge took cognizance of the offence without giving the accused an opportunity to be heard, contrary to the proviso of Section 223 of the BNSS. The appellant appealed to the Supreme Court, arguing that the procedural requirement was violated.",
+  "crime_or_issue": "Opportunity of hearing before cognizance",
+  "sections_involved": [
+   "Section 223 BNSS",
+   "Section 44(1)(b) PMLA",
+   "Section 200 CrPC"
+  ],
+  "judgment": "The Supreme Court set aside the impugned order for non‑compliance with the proviso to Section 223 BNSS and directed the appellant to appear before the Special Court to be given a hearing; the appeal was partly allowed.",
+  "judgment_date": "09 May 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Accused to be given opportunity of being heard before the Special Court; no monetary penalty imposed",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 2.6188201904296875,
+   "parse_failed": false
+  }
+ },
+ "doc_011": {
+  "judges": [
+   "Pamidighantam Sri Narasimha",
+   "Pankaj Mithal"
+  ],
+  "lawyers": [],
+  "complainant": "State of Maharashtra & Ors.",
+  "accused": "Prism Cement Limited & Anr.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 13928 of 2015",
+  "document_subtype": "Judgment",
+  "what_happened": "Prism Cement had been granted tax exemption certificates under the Package Scheme of Incentives, 1993 before the Finance Act, 2002 amended Section 8(5) of the CST Act. The State Government attempted to withdraw the exemption retrospectively without notice. The Supreme Court examined whether the amendment applied retrospectively and whether the State could cancel the certificates without hearing. It held that the amendment was prospective and the State could not unilaterally revoke the accrued rights.",
+  "crime_or_issue": "Retrospective tax exemption removal",
+  "sections_involved": [
+   "Section 8(5) Central Sales Tax Act, 1956",
+   "Finance Act, 2002"
+  ],
+  "judgment": "The appeal was dismissed; the entitlement certificates remained valid and the State could not demand tax.",
+  "judgment_date": "12 February 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Entitlement certificate upheld; no tax liability imposed on the assessee.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 1.6657793521881104,
+   "parse_failed": false
+  }
+ },
+ "doc_012": {
+  "judges": [
+   "Sanjay Karol",
+   "Prashant Kumar Mishra"
+  ],
+  "lawyers": [
+   "Shyam Manohar",
+   "Manju Jetley",
+   "Shovan Mishra",
+   "Bipasa Tripathy"
+  ],
+  "complainant": "Kalia Garadia (father of the deceased)",
+  "accused": "Padman Bibhar",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 2748 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "The deceased was last seen with the accused at a river and later in a cashew field. The body was found floating in the river the next day. The trial court convicted the accused based solely on the 'last seen together' theory and recovered weapon, but the Supreme Court found this evidence insufficient and set aside the conviction.",
+  "crime_or_issue": "Murder conviction on weak circumstantial evidence",
+  "sections_involved": [
+   "Section 302 IPC",
+   "Section 201 IPC"
+  ],
+  "judgment": "The Supreme Court acquitted the appellant, setting aside the conviction and sentence.",
+  "judgment_date": "21 May 2025",
+  "judgment_outcome": "Acquitted",
+  "penalty_or_relief": "Appellant released; no penalty imposed",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 7.776741981506348,
+   "parse_failed": false
+  }
+ },
+ "doc_013": {
+  "judges": [
+   "Pamidighantam Sri Narasimha",
+   "Joymalya Bagchi"
+  ],
+  "lawyers": [
+   "Priya Kumar",
+   "Renuka Arora",
+   "Nishant Kumar",
+   "Vikramjit Banerjee",
+   "Abhishek Singh",
+   "Raghav Sharma",
+   "Ishaan Sharma",
+   "C.K. Sharma",
+   "Archana Shurve Shinde",
+   "N. Visakamurthy"
+  ],
+  "complainant": "M/s Harcharan Dass Gupta",
+  "accused": "Union of India",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 6807 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellant, a MSME supplier based in Delhi, was selected by ISRO for a construction project. A dispute arose and the Delhi Facilitation Council referred the matter to arbitration at the Delhi Arbitration Centre. The respondent challenged the jurisdiction, claiming the contract stipulated Bengaluru as the seat, and obtained a stay from the Karnataka High Court. The Supreme Court held that under Section 18(4) of the MSMED Act, arbitration jurisdiction lies with the Facilitation Council where the supplier is located, overriding the private agreement.",
+  "crime_or_issue": "Arbitration jurisdiction under MSMED Act",
+  "sections_involved": [
+   "Section 18(4) Micro, Small and Medium Enterprises (Development) Act, 2006",
+   "Arbitration and Conciliation Act, 1996"
+  ],
+  "judgment": "Appeal allowed; the order of the Karnataka High Court was set aside and arbitral proceedings were restored under the Delhi Arbitration Centre.",
+  "judgment_date": "14 May 2025",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Restoration of arbitration proceedings under the Delhi Arbitration Centre",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 20.089130878448486,
+   "parse_failed": false
+  }
+ },
+ "doc_017": {
+  "judges": [
+   "J.K. Maheshwari",
+   "Rajesh Bindal"
+  ],
+  "lawyers": [
+   "Shashi Kiran",
+   "Sadhana Sandhu",
+   "Rau P.S. Girwar",
+   "Archana Arora",
+   "K.T. Rau",
+   "Anju Sen",
+   "Pradeep Gaur",
+   "Amit Gaur",
+   "Mansi",
+   "Rameshwar Prasad Goyal"
+  ],
+  "complainant": "Parminder Singh",
+  "accused": "Honey Goyal and Others",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 4299 of 2025",
+  "document_subtype": "Judgment",
+  "what_happened": "Parminder Singh, a 21‑year‑old veterinary student and state‑level volleyball player, was hit by a car on 03‑06‑2014, resulting in quadriplegia and 100% disability. He filed a claim petition for compensation. The Tribunal awarded ₹5,16,000, which the High Court enhanced to ₹15,25,600. The Supreme Court further enhanced the compensation to ₹36,84,000, considering loss of income, medical expenses, physiotherapy, and loss of marriage prospects, and directed direct bank transfer of the amount.",
+  "crime_or_issue": "Motor accident compensation",
+  "sections_involved": [
+   "Motor Vehicles Act, 1988",
+   "Code of Criminal Procedure, 1973"
+  ],
+  "judgment": "The Supreme Court enhanced the compensation to Rs 36,84,000 and ordered that the amount be transferred directly to the appellant’s bank account, with appropriate directions for fixed‑deposit portions.",
+  "judgment_date": "18 March 2025",
+  "judgment_outcome": "Allowed",
+  "penalty_or_relief": "Compensation of Rs 36,84,000 awarded and directed to be paid by the insurance company into the appellant’s bank account",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.528163194656372,
+   "parse_failed": false
+  }
+ },
+ "doc_020": {
+  "judges": [
+   "J.B. Pardiwala",
+   "R. Mahadevan"
+  ],
+  "lawyers": [
+   "Gaurav Agarwal",
+   "Chandrashekhar A Chakdabbi",
+   "Vaibhav Shukla",
+   "Himanshu Sinha",
+   "Anshul Rai",
+   "Ankit Mishra",
+   "Archit Mandhyan",
+   "Kanupriya Mishra",
+   "Shantanu Krishna"
+  ],
+  "complainant": "M/s Techno Prints (appellant contractor)",
+  "accused": "Chhattisgarh Text Book Corporation (respondent no.1)",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 2362 of 2025",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "The appellant, a printing contractor, was issued a show‑cause notice by the respondent corporation seeking to blacklist it for three years and forfeit its earnest money deposit, alleging breach of tender clauses. The appellant challenged the notice in a writ petition, which was dismissed by the High Court. On appeal, the Supreme Court examined whether the authority had a valid basis to issue the notice and found no sufficient reason for blacklisting. Consequently, the show‑cause notice regarding blacklisting was quashed, though the forfeiture of the EMD was left untouched.",
+  "crime_or_issue": "Blacklisting for tender breach",
+  "sections_involved": [
+   "Constitution of India"
+  ],
+  "judgment": "The Supreme Court quashed the show‑cause notice calling for blacklisting and set aside that part of the order; the forfeiture of the EMD was allowed to stand.",
+  "judgment_date": "12 February 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Blacklisting order set aside; EMD forfeiture of Rs.5,00,000 upheld",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 22.56194281578064,
+   "parse_failed": false
+  }
+ },
+ "doc_025": {
+  "judges": [
+   "J.B. Pardiwala",
+   "K.V. Viswanathan"
+  ],
+  "lawyers": [
+   "Tushar Mehta",
+   "Sanjay Kapur",
+   "Surya Prakash",
+   "Shubhra Kapur",
+   "Mansi Kapur",
+   "Abhishek Tiwari",
+   "Nalin Kohli",
+   "Aarushi Yadav",
+   "Chirag Madan",
+   "Ravleen Sabharwal",
+   "G. Sai Krishna Kumar",
+   "Rahul Agarwal",
+   "Ronit Bose",
+   "Nimisha Menon",
+   "Ayuushman Arora",
+   "Randeep Sabharwal",
+   "Vijay Pal",
+   "Deepankar",
+   "Anubhav"
+  ],
+  "complainant": "Hindustan Petroleum Corporation Ltd.",
+  "accused": "Respondent (sub‑vendor/assigned party)",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 14647 of 2025",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "Hindustan Petroleum floated a tender and awarded a purchase order to a contractor, prohibiting sub‑letting without written consent. The contractor assigned its receivables to a sub‑vendor, who later claimed payment from Hindustan Petroleum and invoked arbitration under the Arbitration and Conciliation Act, 1996. The High Court referred the dispute to arbitration under s.11(4). The Supreme Court examined whether an arbitration agreement existed between Hindustan Petroleum and the sub‑vendor and held that no such agreement existed, setting aside the High Court's order.",
+  "crime_or_issue": "Existence of arbitration agreement",
+  "sections_involved": [
+   "Section 11(4) Arbitration and Conciliation Act, 1996"
+  ],
+  "judgment": "The appeal is allowed; the High Court's order referring the parties to arbitration is set aside and the arbitration application is dismissed.",
+  "judgment_date": "09 December 2025",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "No costs awarded; High Court order dismissed; parties may pursue other remedies.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 18.325716972351074,
+   "parse_failed": false
+  }
+ },
+ "doc_031": {
+  "judges": [
+   "J.K. Maheshwari",
+   "Rajesh Bindal"
+  ],
+  "lawyers": [
+   "Aniruddha Joshi",
+   "Rajeev Maheshwaranand Roy",
+   "Nityanand Singh",
+   "Ashutosh Kumar Mishra",
+   "Radhika Goel",
+   "V. V. Manoharam",
+   "Joohi",
+   "Saurabh Upadhyay",
+   "Prakash Kumar Singh"
+  ],
+  "complainant": "M/s Sitaram Enterprises",
+  "accused": "Prithviraj Vardichand Jain",
+  "court": "Supreme Court of India",
+  "case_number": "Contempt Petition (Civil) Nos. 196-197 of 2024",
+  "document_subtype": "Judgment/Order",
+  "what_happened": "An eviction decree was passed against the tenant, who was given nine months to vacate. The tenant filed multiple review petitions and failed to appear despite warrants, and did not deliver possession of the premises. The Supreme Court held that the tenant deliberately and willfully disobeyed its directions and was guilty of contempt.",
+  "crime_or_issue": "Willful non‑compliance with court order",
+  "sections_involved": [
+   "Contempt of Courts Act, 1971",
+   "Article 129 Constitution of India"
+  ],
+  "judgment": "The Court found the contemnor guilty of contempt, ordered him to hand over vacant possession within seven days, directed payment of execution costs, and, considering his age, refrained from imprisonment.",
+  "judgment_date": "09 September 2024",
+  "judgment_outcome": "Convicted",
+  "penalty_or_relief": "Vacant possession to be delivered within 7 days; payment of costs of execution and police assistance; no jail term, but costs recoverable from the contemnor",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.05707597732544,
+   "parse_failed": false
+  }
+ },
+ "doc_041": {
+  "judges": [
+   "M. M. Sundresh",
+   "Aravind Kumar"
+  ],
+  "lawyers": [
+   "P. Vishwanath Shetty",
+   "R. Basant",
+   "Shariq Ahmed",
+   "Talha Abdul Rahman",
+   "Tariq Ahmed",
+   "Ismail Zabiulla",
+   "Akshay Sahay",
+   "Vibhav Chaturvedi",
+   "K.M. Nataraj",
+   "Mukesh Kumar Maroria",
+   "Vanshaja Shukla",
+   "Rajat Nair",
+   "Shailesh Madiyal",
+   "Vatsal Joshi",
+   "Anuj Srinivas Udupa",
+   "Padmesh Mishra"
+  ],
+  "complainant": "Sarfaraz Alam",
+  "accused": "Union of India & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Criminal Appeal No. 45 of 2024",
+  "document_subtype": "Judgment",
+  "what_happened": "Four persons were apprehended in a customs raid that uncovered gold and foreign currency. One of them, the detenue, was detained under the Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974. The detenue claimed he was not informed of his right to make a representation against the detention order. The Supreme Court examined whether the authorities had complied with Article 22(5) of the Constitution regarding communication of that right.",
+  "crime_or_issue": "Validity of detention order",
+  "sections_involved": [
+   "Article 22(5) Constitution of India",
+   "Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974"
+  ],
+  "judgment": "The Supreme Court found no error in the procedure, held that the detenue had been adequately informed, and dismissed the appeal, upholding the detention order.",
+  "judgment_date": "04 January 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "No relief granted to the appellant; detention order upheld",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.91562581062317,
+   "parse_failed": false
+  }
+ },
+ "doc_046": {
+  "judges": [
+   "Pamidighantam Sri Narasimha",
+   "Aravind Kumar"
+  ],
+  "lawyers": [
+   "Shailesh Madiyal",
+   "Vaibhav Sabharwal",
+   "Divija Mahajan",
+   "Sunidhi Hegde",
+   "Mrigank Prabhakar",
+   "Gagan Gupta",
+   "Anand Sanjay M. Nuli",
+   "Rahmathulla Kothwal",
+   "Siddika Aisha",
+   "Sara Parveen",
+   "Manju Jetley",
+   "D. L. Chidananda",
+   "Ravindera Kumar Verma",
+   "Ishan Roy Chaudhary",
+   "Shubhranshu Padhi",
+   "Suraj Kaushik",
+   "Shiva Swaroop",
+   "Agam Sharma"
+  ],
+  "complainant": "Chaitra Nagammanavar (Appellant)",
+  "accused": "State of Karnataka & Others (Respondents)",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal Nos. 6772-6773 of 2023",
+  "document_subtype": "Judgment",
+  "what_happened": "The appellant, Chaitra Nagammanavar, was appointed as Assistant Professor by Bangalore University based on merit, while respondent No.7, an ST candidate, claimed entitlement to the same post under the 2001 Special Recruitment Rules. The High Court had set aside the appellant's appointment and ordered the appointment of respondent No.7. The Supreme Court upheld the High Court's decision, confirming that the university must follow the 2001 Rules and appoint respondent No.7, while noting the appellant has been serving for over four years and may be accommodated via a supernumerary post.",
+  "crime_or_issue": "Reservation appointment selection",
+  "sections_involved": [
+   "Section 4(1A) Karnataka SCs, STs and OBCs (Reservation of Appointments etc.) Act, 1990",
+   "Section 2(2) Karnataka SCs, STs and OBCs (Reservation of Appointments etc.) Act, 1990",
+   "Section 2(3)(vi) Karnataka SCs, STs and OBCs (Reservation of Appointments etc.) Act, 1990",
+   "Section 53 Karnataka State Universities Act, 2000",
+   "Section 54 Karnataka State Universities Act, 2000",
+   "Section 78 Karnataka State Universities Act, 2000"
+  ],
+  "judgment": "The Supreme Court dismissed the appeals, upheld the High Court's order that respondent No.7 be appointed as per the 2001 Rules, and suggested the university consider creating a supernumerary post for the appellant.",
+  "judgment_date": "02 May 2024",
+  "judgment_outcome": "Dismissed",
+  "penalty_or_relief": "Respondent No.7 entitled to appointment; university may create a supernumerary post for the appellant.",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 24.151437997817993,
+   "parse_failed": false
+  }
+ },
+ "doc_051": {
+  "judges": [
+   "Vikram Nath",
+   "Ahsanuddin Amanullah"
+  ],
+  "lawyers": [],
+  "complainant": "Adv Babasaheb Wasade & Ors.",
+  "accused": "Manohar Gangadhar Muddeshwar & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 10846 of 2018",
+  "document_subtype": "Judgment",
+  "what_happened": "The dispute concerned the convening of a society election meeting on 08.09.2002, the eligibility of seven objectors who were in arrears of membership fees, and the validity of signatures on a requisition. The Working President was found to have lawfully convened the meeting, and the objectors were deemed suspended members without voting rights. The court also examined the status of employee members upon retirement.",
+  "crime_or_issue": "Society election dispute",
+  "sections_involved": [
+   "Section 15 Societies Registration Act, 1860"
+  ],
+  "judgment": "The court directed that fresh elections for the Executive Committee be held by the Charity Commissioner within six months of the judgment.",
+  "judgment_date": "23 January 2024",
+  "judgment_outcome": "Directions Issued",
+  "penalty_or_relief": "Order for fresh elections to be conducted",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 15.581061840057373,
+   "parse_failed": false
+  }
+ },
+ "doc_054": {
+  "judges": [
+   "Sanjiv Khanna",
+   "Dipankar Dutta"
+  ],
+  "lawyers": [],
+  "complainant": "S. Tirupathi Rao",
+  "accused": "M. Lingamaiah & Ors.",
+  "court": "Supreme Court of India",
+  "case_number": "Civil Appeal No. 7920-7921 of 2024",
+  "document_subtype": "Civil Appeal Judgment",
+  "what_happened": "The appellant S. Tirupathi Rao challenged a High Court order that dismissed his petitions seeking recall of a Division Bench judgment. The Supreme Court examined whether the High Court correctly exercised its review jurisdiction under Order XLVII Rule 1 CPC and whether it wrongly entertained a contempt petition barred by limitation. It held that review jurisdiction is not inherent and must meet statutory criteria, and that the contempt petition was time-barred. Consequently, the Supreme Court set aside the High Court's order and allowed the appeals.",
+  "crime_or_issue": "Review jurisdiction and contempt limitation",
+  "sections_involved": [
+   "Section 114 CPC",
+   "Order XLVII Rule 1 CPC",
+   "Article 129 Constitution",
+   "Article 215 Constitution",
+   "Section 20 Contempt of Courts Act"
+  ],
+  "judgment": "The appeals were allowed; the High Court's order dismissing the recall petitions was set aside, and the parties were ordered to bear their own costs.",
+  "judgment_date": "22 July 2024",
+  "judgment_outcome": "Allowed",
+  "penalty_or_relief": "Impugned order set aside; appeals allowed; each party to bear own costs; further disputes to be decided by a competent forum",
+  "_meta": {
+   "n_chars_sent": 8026,
+   "calls": 1,
+   "model_reported": "openai/gpt-oss-120b",
+   "latency_s": 21.17367196083069,
+   "parse_failed": false
+  }
+ }
+}
