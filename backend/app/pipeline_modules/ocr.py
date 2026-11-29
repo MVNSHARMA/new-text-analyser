@@ -21,3 +21,9 @@ def extract_text_with_ocr(file_bytes: bytes) -> str:
     return "\n\n".join(pages).strip()
 
 
+
+
+def extract_pages_with_ocr(file_bytes: bytes) -> List[str]:
+    """OCR each page separately (keeps page numbers for citations)."""
+    images = convert_from_bytes(file_bytes)
+    return [pytesseract.image_to_string(img) for img in images]

@@ -1,17 +1,41 @@
 import React, { useEffect, useRef, useState } from "react";
-import { getGroqApiKey, GROQ_MODEL, API_BASE } from "../config";
+import { postJson } from "../api/http";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
+interface Citation {
+  label: string;
+  chunk_id: string;
+  page_start: number;
+  page_end: number;
+  section: string;
+  snippet: string;
+}
+
+interface RagAnswer {
+  answered: boolean;
+  answer: string;
+  citations: Citation[];
+  grounded: boolean;
+  warning?: string;
+  disclaimer?: string;
+  model?: string | null;
+}
+
 interface ChatMessage {
   id: string;
   role: "user" | "assistant";
   content: string;
   timestamp: Date;
+  citations?: Citation[];
+  grounded?: boolean;
+  warning?: string;
 }
 
 export interface DocumentChatProps {
   isOpen: boolean;
   onClose: () => void;
+  documentId?: string;     // id returned by /api/analyze; needed for grounded document Q&A
+  ragIndexed?: boolean;    // false when the backend could not index this document
   // Case overview
   complainant: string;
   accused: string;
@@ -95,7 +119,7 @@ const TypingIndicator: React.FC = () => (
 
 // ─── Main component ───────────────────────────────────────────────────────────
 const DocumentChat: React.FC<DocumentChatProps> = ({
-  isOpen, onClose,
+  isOpen, onClose, documentId, ragIndexed,
   complainant, accused, court, caseNumber, documentSubtype,
   judges, lawyers,
   whatHappened, crimeOrIssue, sections, judgment,
@@ -151,119 +175,36 @@ const DocumentChat: React.FC<DocumentChatProps> = ({
     setInput("");
     setLoading(true);
 
-    const apiKey = getGroqApiKey();
-
-    // Build chat history for context (last 6 non-welcome messages)
+    // Last few turns (without the welcome message) so short follow-ups like "why?" keep their context
     const historyForApi = messages
       .filter((m) => m.id !== "welcome")
       .slice(-6)
       .map((m) => ({ role: m.role as "user" | "assistant", content: m.content }));
 
-    const systemPrompt = `You are a helpful legal assistant. You have complete information about this specific legal case.
-Answer questions ONLY based on the information below.
-Be direct and confident — if the information is present below, state it clearly.
-
-=== COMPLETE CASE INFORMATION ===
-
-CASE TITLE: ${complainant} vs ${accused}
-COURT: ${court}
-CASE NUMBER: ${caseNumber}
-DOCUMENT TYPE: ${documentSubtype}
-
-JUDGES (who heard this case): ${judges && judges.length > 0 ? judges.join(", ") : "Not identified in document"}
-
-LAWYERS/ADVOCATES (who appeared):
-${lawyers && lawyers.length > 0 ? lawyers.join(", ") : "Not identified in document"}
-
-WHAT HAPPENED (Facts):
-${whatHappened}
-
-CRIME / LEGAL ISSUE:
-${crimeOrIssue}
-
-SECTIONS INVOLVED:
-${sections && sections.length > 0 ? sections.join(", ") : "None identified"}
-
-JUDGMENT (Court's Decision):
-${judgment}
-
-JUDGMENT DATE: ${judgmentDate}
-JUDGMENT OUTCOME: ${judgmentOutcome}
-
-PENALTY / RELIEF GRANTED:
-${penaltyOrRelief}
-
-=== YOUR RULES ===
-1. If someone asks about judges — look at JUDGES above and answer directly with the names
-2. If someone asks about lawyers — look at LAWYERS above
-3. If someone asks about the judgment — use JUDGMENT above
-4. Never say "the document doesn't mention" if the information IS present in the case information above
-5. Use simple plain English
-6. Keep answers under 150 words
-7. End with: "⚖ Note: For legal advice, consult a lawyer."
-8. If truly not in the above info, say: "This specific detail was not extracted from the document."`;
-
     try {
-      let reply = "";
-      const chatMessages = [
-        { role: "system", content: systemPrompt },
-        ...historyForApi,
-        { role: "user", content: trimmed },
-      ];
-
-      // 1. Try direct Groq if client has key configured
-      if (apiKey) {
-        try {
-          const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-            method: "POST",
-            headers: {
-              "Content-Type":  "application/json",
-              "Authorization": `Bearer ${apiKey}`,
-            },
-            body: JSON.stringify({
-              model:      GROQ_MODEL,
-              max_tokens: 800,
-              messages:   chatMessages,
-            }),
-          });
-          if (res.ok) {
-            const json = await res.json() as {
-              choices: Array<{ message: { content: string } }>;
-            };
-            reply = json.choices[0]?.message?.content ?? "";
-          }
-        } catch (clientErr) {
-          console.warn("[DocumentChat] Client-side Groq call failed, falling back to backend:", clientErr);
-        }
+      if (!documentId || ragIndexed === false) {
+        throw new Error(
+          "Document Q&A is not available for this document (it could not be indexed). Please upload it again."
+        );
       }
 
-      // 2. Fall back to secure backend proxy (Render)
-      if (!reply) {
-        const res = await fetch(`${API_BASE}/api/ai/chat`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            messages: chatMessages,
-            max_tokens: 800,
-          }),
-        });
-
-        if (!res.ok) {
-          const err = await res.json().catch(() => ({}));
-          throw new Error(
-            (err as { detail?: string })?.detail ?? `Chat failed with status ${res.status}`
-          );
-        }
-
-        const json = await res.json() as { content: string };
-        reply = json.content;
-      }
+      // Grounded answer: the backend retrieves the relevant passages, answers only from them,
+      // and returns verified citations (page numbers + source text).
+      const rag = await postJson<RagAnswer>("/api/rag/ask", {
+        document_id: documentId,
+        question: trimmed,
+        top_k: 5,
+        history: historyForApi,
+      });
 
       const aiMsg: ChatMessage = {
         id:        `a-${Date.now()}`,
         role:      "assistant",
-        content:   reply || "Sorry, I couldn't generate a response.",
+        content:   rag.answer || "Sorry, I couldn't generate a response.",
         timestamp: new Date(),
+        citations: rag.citations,
+        grounded:  rag.answered ? rag.grounded : undefined,
+        warning:   rag.warning,
       };
 
       setMessages((prev) => [...prev, aiMsg]);
@@ -395,6 +336,27 @@ ${penaltyOrRelief}
               }}>
                 {msg.content}
               </div>
+
+              {/* Verified sources (page + passage) for grounded answers */}
+              {msg.role === "assistant" && msg.warning && (
+                <div style={{ maxWidth: "88%", marginTop: 4, fontSize: "0.72rem", color: "#9a5b00", background: "#fff6e5", border: "1px solid #f2d49b", borderRadius: 8, padding: "6px 9px" }}>
+                  ⚠ {msg.warning}
+                </div>
+              )}
+              {msg.role === "assistant" && msg.citations && msg.citations.length > 0 && (
+                <details style={{ maxWidth: "88%", marginTop: 4, fontSize: "0.72rem", color: "var(--text-muted)" }}>
+                  <summary style={{ cursor: "pointer" }}>
+                    Sources ({msg.citations.length}){msg.grounded ? " · checked against the document" : ""}
+                  </summary>
+                  {msg.citations.map((c) => (
+                    <div key={c.label} style={{ marginTop: 4, paddingLeft: 8, borderLeft: "2px solid var(--gold)" }}>
+                      <strong>[{c.label}] {c.page_start === c.page_end ? `page ${c.page_start}` : `pages ${c.page_start}-${c.page_end}`}</strong>
+                      {c.section ? ` · ${c.section}` : ""}
+                      <div style={{ fontStyle: "italic" }}>“{c.snippet.slice(0, 220)}{c.snippet.length > 220 ? "…" : ""}”</div>
+                    </div>
+                  ))}
+                </details>
+              )}
 
               {/* Timestamp */}
               <span style={{ fontSize: "0.62rem", color: "var(--text-muted)", marginTop: 3, paddingLeft: msg.role === "assistant" ? 2 : 0 }}>

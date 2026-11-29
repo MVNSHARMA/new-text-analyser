@@ -1,8 +1,6 @@
 """
-pipeline.py — AI-powered legal document analysis pipeline.
-
-Uses Groq LLM for all case information extraction.
-FIX 4: Regex fallback for critical fields when AI returns all defaults.
+pipeline.py - legal document analysis pipeline (page-aware extraction, semantic chunking, whole-document LLM
+extraction, RAG indexing, hybrid similar-case search). Regex fallback when the LLM returns all defaults.
 """
 
 from __future__ import annotations
@@ -15,41 +13,60 @@ from typing import Dict, List, Tuple
 import pdfplumber
 
 from .schemas import AnalysisResponse, CaseDetails, CaseOverview, SimilarCase
-from .pipeline_modules.ocr import extract_text_with_ocr
-from .pipeline_modules.preprocessing import clean_extracted_text
+import logging
+
+from .pipeline_modules.ocr import extract_pages_with_ocr, extract_text_with_ocr  # noqa: F401
+from .pipeline_modules.preprocessing import clean_extracted_text, clean_pages
 from .pipeline_modules.ai_extractor import extract_with_ai
-from .pipeline_modules.similarity_engine import find_similar_cases
+from .pipeline_modules.similarity_engine import find_similar_cases as find_similar_cases_tfidf
+from .rag.chunker import chunk_pages
+from .rag.config import get_settings
+
+log = logging.getLogger("lexanalyze.pipeline")
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # TEXT EXTRACTION  (pdfplumber + OCR fallback — unchanged)
 # ═══════════════════════════════════════════════════════════════════════════════
 
-def _extract_text_and_meta(file_bytes: bytes) -> Tuple[str, bool, int, List[str]]:
-    """Extract text from PDF using pdfplumber; fall back to OCR for scanned docs."""
+def _extract_pages_and_meta(file_bytes: bytes) -> Tuple[List[str], bool, int, List[str]]:
+    """Extract text PER PAGE with pdfplumber; fall back to per-page OCR when the whole document has < 500 characters."""
     errors: List[str] = []
     used_ocr = False
     page_count = 0
+    pages: List[str] = []
 
     try:
         with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
             page_count = len(pdf.pages)
-            texts = [page.extract_text() or "" for page in pdf.pages]
-            combined = "\n\n".join(texts).strip()
+            pages = [page.extract_text() or "" for page in pdf.pages]
     except Exception as exc:
-        combined = ""
         errors.append(f"pdfplumber extraction failed: {exc}")
 
-    if len(combined) < 500:
+    if len("\n\n".join(pages).strip()) < 500:
         try:
-            ocr_text = extract_text_with_ocr(file_bytes)
-            if ocr_text:
-                combined = ocr_text
-                used_ocr = True
+            ocr_pages = extract_pages_with_ocr(file_bytes)
+            if any(p.strip() for p in ocr_pages):
+                pages, used_ocr = ocr_pages, True
+                page_count = page_count or len(ocr_pages)
         except Exception as exc:
             errors.append(f"OCR failed: {exc}")
 
-    return combined, used_ocr, page_count, errors
+    return pages, used_ocr, page_count, errors
+
+
+def _extract_text_and_meta(file_bytes: bytes) -> Tuple[str, bool, int, List[str]]:
+    """Backward-compatible wrapper (used by the evaluation toolkit): returns the joined text."""
+    pages, used_ocr, page_count, errors = _extract_pages_and_meta(file_bytes)
+    return "\n\n".join(pages).strip(), used_ocr, page_count, errors
+
+
+def _similar_cases(text: str, issue: str) -> List[SimilarCase]:
+    """Hybrid (dense + BM25) search by default; SIMILARITY_BACKEND=tfidf restores the legacy TF-IDF engine."""
+    if get_settings().similarity_backend == "tfidf":
+        return find_similar_cases_tfidf(text, issue)
+    from .rag.case_search import find_similar_cases as hybrid
+    return hybrid(text, issue)
 
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -150,45 +167,58 @@ def _ai_returned_all_defaults(extracted: Dict) -> bool:
 # MAIN ENTRY POINT
 # ═══════════════════════════════════════════════════════════════════════════════
 
-def analyze_document(file_bytes: bytes, filename: str) -> Dict:
+def analyze_document(file_bytes: bytes, filename: str, user_id: str | None = None) -> Dict:
     """
     Orchestrate the full analysis pipeline:
-      1. Extract text (pdfplumber → OCR fallback)
-      2. Clean text
-      3. AI extraction via Groq
-      4. Regex fallback if AI returned all defaults (FIX 4)
-      5. TF-IDF similar cases
-      6. Build and return AnalysisResponse dict
+      1. Extract text page by page (pdfplumber -> OCR fallback)
+      2. Clean pages (page numbers, running headers/footers across pages)
+      3. Semantic chunking with page/offset provenance
+      4. LLM extraction over the WHOLE document (chunked windows, merged) + regex fallback
+      5. Index chunks (embeddings + vector index + metadata store) for grounded document Q&A
+      6. Similar cases (hybrid dense + BM25)
     """
     errors: List[str] = []
+    doc_id = str(uuid.uuid4())
+    settings = get_settings()
 
     try:
-        raw_text, used_ocr, page_count, extract_errors = _extract_text_and_meta(file_bytes)
+        pages, used_ocr, page_count, extract_errors = _extract_pages_and_meta(file_bytes)
         errors.extend(extract_errors)
 
-        cleaned_text = clean_extracted_text(raw_text)
+        pages = clean_pages(pages)
+        cleaned_text = "\n\n".join(pages).strip()
 
         if not cleaned_text or len(cleaned_text) < 100:
             raise ValueError("Could not extract readable text from this PDF.")
 
-        # ── AI extraction ──
-        extracted = extract_with_ai(cleaned_text)
+        chunks = chunk_pages(pages, settings.chunk_target_chars, settings.chunk_max_chars)
 
-        # ── FIX 4: Regex fallback when AI returns all defaults ──
+        # ── LLM extraction (whole document) ──
+        extracted = extract_with_ai(cleaned_text, chunks=chunks)
+        meta = extracted.pop("_meta", {})
+
+        # ── Regex fallback when the LLM returned all defaults ──
         if _ai_returned_all_defaults(extracted):
-            print("[Pipeline] AI returned all defaults — applying regex fallback")
+            log.info("LLM returned all defaults - applying regex fallback")
             fallback = _regex_fallback(cleaned_text)
             for key, val in fallback.items():
                 if val and val != "Not identified":
                     extracted[key] = val
+        if meta.get("error"):
+            errors.append(f"Extraction warning: {meta['error']}")
 
-        # ── Similar cases via TF-IDF ──
-        similar_cases_raw: List[SimilarCase] = find_similar_cases(
-            cleaned_text,
-            extracted.get("crime_or_issue", ""),
-        )
+        # ── Index for grounded Q&A (non-fatal) ──
+        rag_info: Dict = {}
+        if settings.rag_enabled:
+            try:
+                from .rag.service import get_service
+                rag_info = get_service().index_pages(doc_id, pages, filename, user_id, used_ocr, chunks=chunks)
+            except Exception as exc:  # noqa: BLE001
+                errors.append(f"Document Q&A indexing failed: {exc}")
 
-        # ── Build schema objects ──
+        # ── Similar cases ──
+        similar_cases_raw: List[SimilarCase] = _similar_cases(cleaned_text, extracted.get("crime_or_issue", ""))
+
         case_overview = CaseOverview(
             judges=extracted.get("judges", []),
             lawyers=extracted.get("lawyers", []),
@@ -197,7 +227,6 @@ def analyze_document(file_bytes: bytes, filename: str) -> Dict:
             court=extracted.get("court", "Not identified"),
             case_number=extracted.get("case_number", "Not identified"),
         )
-
         case_details = CaseDetails(
             what_happened=extracted.get("what_happened", "Not available"),
             crime_or_issue=extracted.get("crime_or_issue", "Not identified"),
@@ -209,7 +238,7 @@ def analyze_document(file_bytes: bytes, filename: str) -> Dict:
         )
 
         response = AnalysisResponse(
-            document_id=str(uuid.uuid4()),
+            document_id=doc_id,
             filename=filename,
             document_subtype=extracted.get("document_subtype", "Unknown"),
             case_overview=case_overview,
@@ -218,13 +247,18 @@ def analyze_document(file_bytes: bytes, filename: str) -> Dict:
             used_ocr=used_ocr,
             page_count=page_count,
             errors=errors,
+            chunk_count=len(chunks),
+            rag_indexed=bool(rag_info),
+            model_used=meta.get("model_used") or "",
+            extraction_mode=str(meta.get("mode", settings.extraction_mode)),
+            llm_calls=int(meta.get("calls", 0)),
+            windows_skipped=int(meta.get("windows_skipped", 0)),
         )
-
         return response.model_dump()
 
     except Exception as exc:
         return AnalysisResponse(
-            document_id=str(uuid.uuid4()),
+            document_id=doc_id,
             filename=filename,
             document_subtype="Unknown",
             case_overview=CaseOverview(),

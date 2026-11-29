@@ -1,0 +1,5 @@
+# Optional, recommended for the full RAG stack (semantic embeddings + FAISS). Without them the app still runs
+# using the lexical HashingEmbedder and a numpy vector index (see GET /api/rag/status for what is active).
+-r requirements.txt
+sentence-transformers>=2.7
+faiss-cpu>=1.8

@@ -22,10 +22,10 @@ AI-powered legal document analysis for lawyers, students, and citizens. Upload a
 | Feature | Description |
 |---|---|
 | PDF Upload & OCR | Typed and scanned PDFs, up to 10 MB |
-| AI Case Extraction | Groq Llama 3 extracts judges, lawyers, parties, judgment |
-| Similar Case Finder | TF-IDF similarity against reference corpus |
+| AI Case Extraction | LLM extracts judges, lawyers, parties, judgment from the WHOLE document (semantic chunks, merged) |
+| Similar Case Finder | Hybrid dense + BM25 search over a reference corpus (BM25 when only the lexical fallback embedder is available) |
 | Plain English Explainer | Groq AI simplification |
-| Chat with Document | Ask questions about the case |
+| Chat with Document | RAG: answers only from retrieved passages, with page-level citations that are checked against the text |
 | Multilingual Support | 12 Indian languages via Groq AI |
 | Legal Dictionary | 60+ terms with plain-English definitions |
 | Legal Templates | 6 ready-to-use Indian legal document templates |
@@ -44,9 +44,10 @@ AI-powered legal document analysis for lawyers, students, and citizens. Upload a
 | Layer | Technology |
 |---|---|
 | Backend | Python 3.11+, FastAPI, Uvicorn |
-| AI Extraction | Groq API (llama-3.1-8b-instant) |
+| AI Extraction / Q&A | Groq API, ONE model set by `GROQ_MODEL` (the model that answered is recorded) |
+| RAG | Semantic chunking, sentence-transformers embeddings (optional), FAISS index (optional), BM25, SQLite/PostgreSQL metadata |
 | PDF Parsing | pdfplumber, Tesseract OCR |
-| Similarity | scikit-learn TF-IDF |
+| Legacy similarity | scikit-learn TF-IDF (`SIMILARITY_BACKEND=tfidf`) |
 | Frontend | React 18, TypeScript, Vite |
 | PDF Export | jsPDF |
 | Word Export | docx |
@@ -116,7 +117,16 @@ Frontend available at `http://localhost:5173`
 | `GOOGLE_CLIENT_SECRET` | Google OAuth client secret |
 | `GOOGLE_REDIRECT_URI` | OAuth callback URL |
 | `FRONTEND_URL` | Frontend base URL (for OAuth redirect) |
-| `GROQ_API_KEY` | Groq API key for AI extraction |
+| `GROQ_API_KEY` | Groq API key (server side only) |
+| `GROQ_MODEL` | The single model used for every LLM call (check ids with `python -m lexeval.check_models`) |
+| `GROQ_FALLBACK_MODELS` | Optional comma-separated fallbacks; the answering model is always recorded |
+| `DATABASE_URL` | Empty = SQLite in `backend/data`; `postgresql://...` = PostgreSQL (needs `psycopg2`; untested in development) |
+| `EMBEDDING_BACKEND` / `EMBEDDING_MODEL` | `auto` uses sentence-transformers if installed, else a lexical fallback |
+| `VECTOR_BACKEND` | `auto` uses FAISS if installed, else numpy |
+| `EXTRACTION_MODE` | `chunked` (whole document) or `truncated` (old head+tail behaviour) |
+| `SIMILARITY_BACKEND` | `hybrid` or `tfidf` (legacy) |
+
+See `backend/.env.example` for all RAG settings.
 | `GMAIL_USER` | Gmail address for sending email reports |
 | `GMAIL_APP_PASSWORD` | Gmail App Password (16 chars, not your regular password) |
 
@@ -125,7 +135,8 @@ Frontend available at `http://localhost:5173`
 | Variable | Description |
 |---|---|
 | `VITE_API_URL` | Backend URL (default: `http://localhost:8000`) |
-| `VITE_GROQ_API_KEY` | Groq API key for Plain English, Chat, and Translation |
+
+> **Security:** the frontend no longer calls Groq and no longer reads `VITE_GROQ_API_KEY`. All LLM calls go through the authenticated backend. If you ever set `VITE_GROQ_API_KEY` on Vercel/Render, delete it and **rotate that key** (anything in a Vite build is public).
 
 ---
 
@@ -165,7 +176,6 @@ Frontend available at `http://localhost:5173`
 5. **Publish Directory:** `dist`
 6. Add environment variables:
    - `VITE_API_URL` = your backend URL from the step above (e.g. `https://lexanalyze-backend.onrender.com`)
-   - `VITE_GROQ_API_KEY` = your Groq API key
 
 > **Note:** After deploying the backend, update `ALLOWED_ORIGINS` in the backend environment variables to include your frontend URL (e.g. `https://lexanalyze-frontend.onrender.com`). Also update `GOOGLE_REDIRECT_URI` and `FRONTEND_URL` to your production URLs.
 
@@ -204,3 +214,33 @@ This app uses the [Groq API](https://groq.com/) with the `llama-3.1-8b-instant` 
 - Plain English explanations (frontend)
 - Document chat (frontend)
 - Multilingual translation (frontend)
+
+
+---
+
+## RAG, evaluation and verification
+
+* How the RAG layer works, what is and is not implemented, and what has been verified: [`docs/ARCHITECTURE_AND_LIMITS.md`](docs/ARCHITECTURE_AND_LIMITS.md)
+* How to evaluate the system with your own documents: [`docs/EVALUATION_GUIDE.md`](docs/EVALUATION_GUIDE.md)
+* Check an installation (packages, embedder, FAISS, database, Groq key and model, end-to-end): `cd backend && python verify_setup.py --pdf some.pdf`
+* Tests (no network or API key needed): `cd backend && python -m unittest tests.test_rag tests.test_pipeline lexeval.tests.test_new_tools lexeval.tests.test_lexeval`
+* Optional full RAG stack: `pip install -r requirements-rag.txt` (sentence-transformers pulls in PyTorch, about 2 GB; it will not fit a small free-tier instance).
+* Persistence: Render's disk is ephemeral. Set `DATABASE_URL` to a PostgreSQL database and uploaded documents stay queryable across restarts (vector indexes are rebuilt from the stored chunks on demand).
+
+
+---
+
+## Production hardening notes
+
+**CORS.** Only the origins in `ALLOWED_ORIGINS` plus `FRONTEND_URL` are allowed. To also allow Vercel preview URLs set
+`ALLOWED_ORIGIN_REGEX`, e.g. `^https://lexanalyze[a-z0-9-]*\.vercel\.app$`. There is no catch-all default any more.
+
+**Persistence on Render's free tier.** The disk is wiped on every restart, which would delete user accounts, uploaded-document
+chunks and Q&A logs. Set `DATABASE_URL` to a PostgreSQL URL (Render Postgres, Neon, Supabase ...) and all of these are kept in
+the database (the vector index is rebuilt automatically from the stored chunks). Existing `users.json` users are imported the
+first time the app starts with a database. Without `DATABASE_URL` everything stays in local files (fine for development).
+
+**Semantic search.** `requirements.txt` deliberately does not include `sentence-transformers`/`faiss-cpu` (they pull in PyTorch,
+roughly 1 GB, which does not fit Render's 512 MB free instances). The app then uses keyword (BM25) retrieval. On a machine or a
+paid instance with enough memory, run `pip install -r requirements-rag.txt` for semantic embeddings; `GET /api/rag/status`
+shows which backend is active.

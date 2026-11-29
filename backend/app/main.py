@@ -1,10 +1,10 @@
+import logging
 import os
 from dotenv import load_dotenv
 
 from fastapi import FastAPI, UploadFile, File, HTTPException, Request, Depends, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
-from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.util import get_remote_address
 from slowapi.errors import RateLimitExceeded
@@ -17,23 +17,38 @@ from starlette.middleware.sessions import SessionMiddleware
 # ---------------------------------------------------------------------------
 from app.schemas import AnalysisResponse
 from app.pipeline import analyze_document
-from app.auth import verify_access_token
+from app.deps import require_auth
 from app.routes.auth_routes import router as auth_router, email_router
 from app.routes.ai_routes import router as ai_router
+from app.routes.rag_routes import router as rag_router
 
 # ---------------------------------------------------------------------------
 # Environment
 # ---------------------------------------------------------------------------
 load_dotenv()
 
+def _origin(u: str) -> str:
+    return u.strip().rstrip("/")
+
 ALLOWED_ORIGINS: list[str] = [
-    o.strip()
+    _origin(o)
     for o in os.getenv("ALLOWED_ORIGINS", "http://localhost:5173").split(",")
     if o.strip()
 ]
+# The frontend URL is always an allowed origin as well.
+_frontend = _origin(os.getenv("FRONTEND_URL", ""))
+if _frontend and _frontend not in ALLOWED_ORIGINS:
+    ALLOWED_ORIGINS.append(_frontend)
+
+# Optional: a regex for origins you cannot list one by one, e.g. Vercel preview deployments:
+#   ALLOWED_ORIGIN_REGEX=^https://lexanalyze[a-z0-9-]*\.vercel\.app$
+# Empty (default) = only the exact origins above are allowed. Never use a catch-all pattern here.
+ALLOWED_ORIGIN_REGEX: str | None = os.getenv("ALLOWED_ORIGIN_REGEX", "").strip() or None
 
 MAX_FILE_SIZE_BYTES: int = int(os.getenv("MAX_FILE_SIZE_MB", "10")) * 1024 * 1024
 SECRET_KEY: str = os.getenv("SECRET_KEY", "change-me-in-production")
+if SECRET_KEY == "change-me-in-production":
+    logging.getLogger("lexanalyze").warning("SECRET_KEY is not set - using an insecure default. Set it in production.")
 
 # ---------------------------------------------------------------------------
 # Rate limiter
@@ -43,32 +58,7 @@ limiter = Limiter(key_func=get_remote_address, default_limits=[])
 # ---------------------------------------------------------------------------
 # Security scheme for protected endpoints
 # ---------------------------------------------------------------------------
-bearer_scheme = HTTPBearer(auto_error=False)
 
-
-def require_auth(
-    credentials: HTTPAuthorizationCredentials | None = Depends(bearer_scheme),
-) -> str:
-    """Dependency — validates JWT and returns the user id."""
-    if credentials is None:
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Not authenticated.",
-            headers={"WWW-Authenticate": "Bearer"},
-        )
-    user_id = verify_access_token(credentials.credentials)
-    if user_id is None:
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Invalid or expired token.",
-            headers={"WWW-Authenticate": "Bearer"},
-        )
-    return user_id
-
-
-# ---------------------------------------------------------------------------
-# App
-# ---------------------------------------------------------------------------
 app = FastAPI(
     title="Legal Document Analyzer & Intelligent Case Summarizer",
     description="Decision-support tool for understanding legal documents. Does NOT provide legal advice.",
@@ -85,7 +75,7 @@ app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=ALLOWED_ORIGINS if ALLOWED_ORIGINS else ["http://localhost:5173"],
-    allow_origin_regex=r"^https?://.*",
+    allow_origin_regex=ALLOWED_ORIGIN_REGEX,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -101,6 +91,7 @@ app.add_middleware(
 app.include_router(auth_router)
 app.include_router(email_router)
 app.include_router(ai_router)
+app.include_router(rag_router)
 
 
 # ---------------------------------------------------------------------------
@@ -129,7 +120,7 @@ async def analyze(
         )
 
     try:
-        result = analyze_document(file_bytes, filename=file.filename)
+        result = analyze_document(file_bytes, filename=file.filename, user_id=user_id)
         return JSONResponse(content=result)
     except HTTPException:
         raise

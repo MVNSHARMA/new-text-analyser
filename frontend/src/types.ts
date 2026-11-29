@@ -35,4 +35,10 @@ export interface AnalysisResponse {
   used_ocr: boolean;
   page_count: number;
   errors: string[];
+  chunk_count?: number;       // semantic chunks indexed for document Q&A
+  rag_indexed?: boolean;      // true when the document can be queried via /api/rag/ask
+  model_used?: string;        // model id reported by the LLM provider for extraction
+  extraction_mode?: string;   // chunked | truncated
+  llm_calls?: number;
+  windows_skipped?: number;   // > 0 when a very long document was sampled instead of read in full
 }

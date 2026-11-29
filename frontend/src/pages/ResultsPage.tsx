@@ -680,6 +680,8 @@ const ResultsPage: React.FC<ResultsPageProps> = ({ data, onReset }) => {
       <DocumentChat
         isOpen={chatOpen}
         onClose={() => setChatOpen(false)}
+        documentId={data.document_id}
+        ragIndexed={data.rag_indexed}
         complainant={data.case_overview.complainant}
         accused={data.case_overview.accused}
         court={data.case_overview.court}

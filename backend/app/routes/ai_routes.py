@@ -5,54 +5,29 @@ Eliminates the need for frontend clients or Vercel to store the GROQ_API_KEY.
 
 from __future__ import annotations
 
-import os
-from typing import Any, Dict, List
-from fastapi import APIRouter, HTTPException
+import logging
+from typing import List
+
+from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
-from groq import Groq
+
+from app.deps import rate_limit, require_auth
+from app.rag.llm import GroqLLM, LLMUnavailable
 
 router = APIRouter(prefix="/api/ai", tags=["AI Services"])
+log = logging.getLogger("lexanalyze.ai")
 
-_client: Groq | None = None
-
-
-def _get_client() -> Groq:
-    global _client
-    if _client is None:
-        api_key = os.environ.get("GROQ_API_KEY", "")
-        if not api_key:
-            raise HTTPException(
-                status_code=500,
-                detail="GROQ_API_KEY is not configured on the backend server.",
-            )
-        _client = Groq(api_key=api_key)
-    return _client
+_llm = GroqLLM()
 
 
 def _call_groq(messages: list[dict[str, str]], max_tokens: int = 1000) -> str:
-    client = _get_client()
-    candidate_models = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b"]
-    last_err: Exception | None = None
-
-    for model_name in candidate_models:
-        try:
-            res = client.chat.completions.create(
-                model=model_name,
-                messages=messages,  # type: ignore
-                max_tokens=max_tokens,
-                temperature=0.2,
-            )
-            content = res.choices[0].message.content
-            if content:
-                return content.strip()
-        except Exception as e:
-            last_err = e
-            continue
-
-    raise HTTPException(
-        status_code=502,
-        detail=f"All Groq AI models failed. Last error: {last_err}",
-    )
+    """One configured model (GROQ_MODEL, optional GROQ_FALLBACK_MODELS). Raises HTTP 502/503 on failure."""
+    try:
+        res = _llm.complete(messages, max_tokens=max_tokens, temperature=0.2)
+    except LLMUnavailable as exc:
+        raise HTTPException(status_code=503, detail=str(exc))
+    log.info("AI call answered by model %s", res.model)
+    return res.text
 
 
 # ---------------------------------------------------------------------------
@@ -95,16 +70,18 @@ class TranslateResponse(BaseModel):
 # Routes
 # ---------------------------------------------------------------------------
 @router.post("/chat", response_model=ChatResponse)
-async def chat_with_document(req: ChatRequest):
+def chat_with_document(req: ChatRequest, user_id: str = Depends(require_auth)):
     """Answers questions about legal documents securely via backend Groq client."""
+    rate_limit(user_id, "ai", 30, 60)
     msgs = [{"role": m.role, "content": m.content} for m in req.messages]
     reply = _call_groq(msgs, max_tokens=req.max_tokens)
     return ChatResponse(content=reply)
 
 
 @router.post("/explain", response_model=ExplainResponse)
-async def explain_in_plain_english(req: ExplainRequest):
+def explain_in_plain_english(req: ExplainRequest, user_id: str = Depends(require_auth)):
     """Simplifies legal document facts and issues into clear, plain English."""
+    rate_limit(user_id, "ai", 30, 60)
     system_prompt = (
         "You are a legal document simplifier. Explain legal documents in simple plain English "
         "that a non-lawyer can understand. Use short sentences. Avoid legal jargon."
@@ -129,8 +106,9 @@ async def explain_in_plain_english(req: ExplainRequest):
 
 
 @router.post("/translate", response_model=TranslateResponse)
-async def translate_legal_text(req: TranslateRequest):
+def translate_legal_text(req: TranslateRequest, user_id: str = Depends(require_auth)):
     """Translates legal text while preserving names, court names, and section references."""
+    rate_limit(user_id, "ai", 30, 60)
     if req.target_language == "en" or not req.text.strip():
         return TranslateResponse(translated_text=req.text)
 

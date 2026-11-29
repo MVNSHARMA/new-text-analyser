@@ -1,0 +1,15 @@
+{
+  "_README": "One entry per judgment. Use null / [] when the field is genuinely absent from the document. Copy values as written in the document. Delete the EXAMPLE entry.",
+  "EXAMPLE_DELETE_ME": {
+    "scanned": false,
+    "court": "Supreme Court of India",
+    "case_number": "Civil Appeal No. 1234 of 2019",
+    "complainant": "A. Kumar",
+    "accused": "State of X",
+    "judges": ["D. Y. Chandrachud", "A. S. Bopanna"],
+    "lawyers": ["R. Sharma"],
+    "sections_involved": ["Section 420 IPC", "Article 21"],
+    "judgment_date": "12/03/2020",
+    "judgment_outcome": "Allowed"
+  }
+}

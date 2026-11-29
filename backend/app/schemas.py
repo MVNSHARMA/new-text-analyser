@@ -40,3 +40,9 @@ class AnalysisResponse(BaseModel):
     used_ocr: bool = False
     page_count: int = 0
     errors: List[str] = []
+    chunk_count: int = 0          # semantic chunks indexed for document Q&A
+    rag_indexed: bool = False     # True when the document can be queried via /api/rag/ask
+    model_used: str = ""          # model id reported by the LLM provider for extraction
+    extraction_mode: str = ""     # chunked | truncated
+    llm_calls: int = 0
+    windows_skipped: int = 0      # >0 when a very long document was sampled instead of read in full

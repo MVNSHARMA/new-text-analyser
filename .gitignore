@@ -71,3 +71,9 @@ Thumbs.db
 *.log
 logs/
 npm-debug.log*
+
+# RAG runtime data and evaluation outputs
+backend/data/indexes/
+backend/data/*.db
+backend/eval_out*/
+backend/eval_data/

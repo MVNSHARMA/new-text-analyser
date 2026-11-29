@@ -1,0 +1,6 @@
+[
+  {"doc_id": "EXAMPLE_DELETE_ME", "question": "Why was the bail application rejected?", "answerable": true,
+   "evidence": ["the co-accused's bail had been rejected and affirmed by the Apex Court"],
+   "answer_keywords": ["co-accused", "rejected"]},
+  {"doc_id": "EXAMPLE_DELETE_ME", "question": "What is the capital of India?", "answerable": false}
+]

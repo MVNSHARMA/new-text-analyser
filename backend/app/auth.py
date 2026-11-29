@@ -98,7 +98,27 @@ class User:
 # ---------------------------------------------------------------------------
 # JSON persistence helpers
 # ---------------------------------------------------------------------------
+def _db_store():
+    """Return the shared MetadataStore when DATABASE_URL points to PostgreSQL (persistent), else None (JSON file)."""
+    if not os.getenv("DATABASE_URL", "").strip().startswith(("postgres://", "postgresql://")):
+        return None
+    from app.rag.service import get_service
+    return get_service().store
+
+
 def _load_users() -> list[dict]:
+    store = _db_store()
+    if store is not None:
+        raw = store.kv_get("users")
+        if raw is not None:
+            return json.loads(raw)
+        # First run on the database: import any users from the old users.json so nobody loses their account.
+        seed: list[dict] = []
+        if USERS_FILE.exists():
+            with USERS_FILE.open("r", encoding="utf-8") as fh:
+                seed = json.load(fh)
+        store.kv_set("users", json.dumps(seed))
+        return seed
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     if not USERS_FILE.exists():
         USERS_FILE.write_text("[]", encoding="utf-8")
@@ -107,6 +127,10 @@ def _load_users() -> list[dict]:
 
 
 def _save_users(users: list[dict]) -> None:
+    store = _db_store()
+    if store is not None:
+        store.kv_set("users", json.dumps(users, ensure_ascii=False))
+        return
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     with USERS_FILE.open("w", encoding="utf-8") as fh:
         json.dump(users, fh, indent=2, ensure_ascii=False)
