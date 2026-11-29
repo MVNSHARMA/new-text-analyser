@@ -1,0 +1,719 @@
+{
+ "n_docs": 48,
+ "systems": [
+  "regex",
+  "llm_truncated",
+  "llm_chunked",
+  "llm_chunked_v2"
+ ],
+ "fields": {
+  "regex": {
+   "case_number": {
+    "n": 48,
+    "mean": 0.8125,
+    "ci": [
+     0.6875,
+     0.9166666666666666
+    ]
+   },
+   "case_number_strict": {
+    "n": 48,
+    "mean": 0.8125,
+    "ci": [
+     0.6875,
+     0.9166666666666666
+    ]
+   },
+   "court": {
+    "n": 48,
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "complainant": {
+    "n": 48,
+    "mean": 0.5625,
+    "ci": [
+     0.4375,
+     0.7083333333333334
+    ]
+   },
+   "accused": {
+    "n": 48,
+    "mean": 0.7708333333333334,
+    "ci": [
+     0.6458333333333334,
+     0.875
+    ]
+   }
+  },
+  "llm_truncated": {
+   "case_number": {
+    "n": 48,
+    "mean": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "case_number_strict": {
+    "n": 48,
+    "mean": 0.9166666666666666,
+    "ci": [
+     0.8333333333333334,
+     0.9791666666666666
+    ]
+   },
+   "court": {
+    "n": 48,
+    "mean": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "complainant": {
+    "n": 48,
+    "mean": 0.5208333333333334,
+    "ci": [
+     0.375,
+     0.6458333333333334
+    ]
+   },
+   "accused": {
+    "n": 48,
+    "mean": 0.5208333333333334,
+    "ci": [
+     0.375,
+     0.6666666666666666
+    ]
+   },
+   "judgment_outcome": {
+    "n": 48,
+    "mean": 0.4791666666666667,
+    "ci": [
+     0.3333333333333333,
+     0.625
+    ]
+   },
+   "judgment_date": {
+    "n": 48,
+    "mean": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "judges": {
+    "n": 48,
+    "mean": 0.9958333333333332,
+    "ci": [
+     0.9874999999999999,
+     1.0
+    ]
+   },
+   "lawyers": {
+    "n": 48,
+    "mean": 0.6437478092163138,
+    "ci": [
+     0.5091166101774864,
+     0.7662763801972159
+    ]
+   },
+   "sections_involved": {
+    "n": 45,
+    "mean": 0.47032745032745027,
+    "ci": [
+     0.38011581011581014,
+     0.5603030303030303
+    ]
+   }
+  },
+  "llm_chunked": {
+   "case_number": {
+    "n": 48,
+    "mean": 0.9791666666666666,
+    "ci": [
+     0.9375,
+     1.0
+    ]
+   },
+   "case_number_strict": {
+    "n": 48,
+    "mean": 0.9166666666666666,
+    "ci": [
+     0.8333333333333334,
+     0.9791666666666666
+    ]
+   },
+   "court": {
+    "n": 48,
+    "mean": 0.9583333333333334,
+    "ci": [
+     0.8958333333333334,
+     1.0
+    ]
+   },
+   "complainant": {
+    "n": 48,
+    "mean": 0.5,
+    "ci": [
+     0.3541666666666667,
+     0.6458333333333334
+    ]
+   },
+   "accused": {
+    "n": 48,
+    "mean": 0.5,
+    "ci": [
+     0.3541666666666667,
+     0.6458333333333334
+    ]
+   },
+   "judgment_outcome": {
+    "n": 48,
+    "mean": 0.4791666666666667,
+    "ci": [
+     0.3333333333333333,
+     0.625
+    ]
+   },
+   "judgment_date": {
+    "n": 48,
+    "mean": 0.125,
+    "ci": [
+     0.041666666666666664,
+     0.22916666666666666
+    ]
+   },
+   "judges": {
+    "n": 48,
+    "mean": 0.9214285714285714,
+    "ci": [
+     0.8853174603174603,
+     0.9569444444444445
+    ]
+   },
+   "lawyers": {
+    "n": 48,
+    "mean": 0.9470797793210872,
+    "ci": [
+     0.9315848695057576,
+     0.9624565027443368
+    ]
+   },
+   "sections_involved": {
+    "n": 45,
+    "mean": 0.4098295573630971,
+    "ci": [
+     0.33053980152019363,
+     0.48899089711267213
+    ]
+   }
+  },
+  "llm_chunked_v2": {
+   "case_number": {
+    "n": 48,
+    "mean": 0.9791666666666666,
+    "ci": [
+     0.9375,
+     1.0
+    ]
+   },
+   "case_number_strict": {
+    "n": 48,
+    "mean": 0.9166666666666666,
+    "ci": [
+     0.8333333333333334,
+     0.9791666666666666
+    ]
+   },
+   "court": {
+    "n": 48,
+    "mean": 0.9583333333333334,
+    "ci": [
+     0.8958333333333334,
+     1.0
+    ]
+   },
+   "complainant": {
+    "n": 48,
+    "mean": 0.5,
+    "ci": [
+     0.3541666666666667,
+     0.6458333333333334
+    ]
+   },
+   "accused": {
+    "n": 48,
+    "mean": 0.5,
+    "ci": [
+     0.3541666666666667,
+     0.6458333333333334
+    ]
+   },
+   "judgment_outcome": {
+    "n": 48,
+    "mean": 0.4791666666666667,
+    "ci": [
+     0.3333333333333333,
+     0.625
+    ]
+   },
+   "judgment_date": {
+    "n": 48,
+    "mean": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "judges": {
+    "n": 48,
+    "mean": 0.9214285714285714,
+    "ci": [
+     0.8853174603174603,
+     0.9569444444444445
+    ]
+   },
+   "lawyers": {
+    "n": 48,
+    "mean": 0.9470797793210872,
+    "ci": [
+     0.9315848695057576,
+     0.9624565027443368
+    ]
+   },
+   "sections_involved": {
+    "n": 45,
+    "mean": 0.4098295573630971,
+    "ci": [
+     0.33053980152019363,
+     0.48899089711267213
+    ]
+   }
+  }
+ },
+ "unsupported": {
+  "regex": {
+   "items": 165,
+   "ungrounded": 0,
+   "unsupported_rate": 0.0
+  },
+  "llm_truncated": {
+   "items": 795,
+   "ungrounded": 33,
+   "unsupported_rate": 0.04150943396226415
+  },
+  "llm_chunked": {
+   "items": 1638,
+   "ungrounded": 41,
+   "unsupported_rate": 0.025030525030525032
+  },
+  "llm_chunked_v2": {
+   "items": 1638,
+   "ungrounded": 41,
+   "unsupported_rate": 0.025030525030525032
+  }
+ },
+ "unsupported_by_field": {
+  "regex": {
+   "flagged": {},
+   "checked": {
+    "court": 47,
+    "complainant": 38,
+    "accused": 38,
+    "case_number": 42
+   },
+   "adjusted_flagged": 0,
+   "adjusted_rate": 0.0
+  },
+  "llm_truncated": {
+   "flagged": {
+    "court": 18,
+    "sections_involved": 9,
+    "accused": 4,
+    "complainant": 2
+   },
+   "checked": {
+    "case_number": 48,
+    "court": 48,
+    "complainant": 48,
+    "accused": 48,
+    "judges": 100,
+    "lawyers": 333,
+    "sections_involved": 170
+   },
+   "adjusted_flagged": 8,
+   "adjusted_rate": 0.010062893081761006
+  },
+  "llm_chunked": {
+   "flagged": {
+    "court": 17,
+    "sections_involved": 16,
+    "complainant": 3,
+    "accused": 2,
+    "lawyers": 3
+   },
+   "checked": {
+    "case_number": 48,
+    "court": 48,
+    "complainant": 48,
+    "accused": 48,
+    "judges": 123,
+    "lawyers": 975,
+    "sections_involved": 348
+   },
+   "adjusted_flagged": 15,
+   "adjusted_rate": 0.009157509157509158
+  },
+  "llm_chunked_v2": {
+   "flagged": {
+    "court": 17,
+    "sections_involved": 16,
+    "complainant": 3,
+    "accused": 2,
+    "lawyers": 3
+   },
+   "checked": {
+    "case_number": 48,
+    "court": 48,
+    "complainant": 48,
+    "accused": 48,
+    "judges": 123,
+    "lawyers": 975,
+    "sections_involved": 348
+   },
+   "adjusted_flagged": 15,
+   "adjusted_rate": 0.009157509157509158
+  }
+ },
+ "four_field_diffs": {
+  "llm_truncated-regex": {
+   "n": 48,
+   "mean_diff": 0.22395833333333334,
+   "ci_lo": 0.140625,
+   "ci_hi": 0.3072916666666667,
+   "p_approx": 0.0
+  },
+  "llm_chunked-regex": {
+   "n": 48,
+   "mean_diff": 0.19791666666666666,
+   "ci_lo": 0.109375,
+   "ci_hi": 0.2864583333333333,
+   "p_approx": 0.0
+  },
+  "llm_chunked_v2-regex": {
+   "n": 48,
+   "mean_diff": 0.19791666666666666,
+   "ci_lo": 0.109375,
+   "ci_hi": 0.2864583333333333,
+   "p_approx": 0.0
+  },
+  "llm_chunked-llm_truncated": {
+   "n": 48,
+   "mean_diff": -0.026041666666666668,
+   "ci_lo": -0.078125,
+   "ci_hi": 0.020833333333333332,
+   "p_approx": 0.3436
+  },
+  "llm_chunked_v2-llm_truncated": {
+   "n": 48,
+   "mean_diff": -0.026041666666666668,
+   "ci_lo": -0.078125,
+   "ci_hi": 0.020833333333333332,
+   "p_approx": 0.3436
+  },
+  "llm_chunked_v2-llm_chunked": {
+   "n": 48,
+   "mean_diff": 0.0,
+   "ci_lo": 0.0,
+   "ci_hi": 0.0,
+   "p_approx": 1.0
+  }
+ },
+ "nine_field_diffs": {
+  "llm_chunked-llm_truncated": {
+   "n": 48,
+   "mean_diff": -0.09115142988035614,
+   "ci_lo": -0.12453858232753266,
+   "ci_hi": -0.058144638425702,
+   "p_approx": 0.0
+  },
+  "llm_chunked_v2-llm_truncated": {
+   "n": 48,
+   "mean_diff": 0.006938847897421611,
+   "ci_lo": -0.02617735432958898,
+   "ci_hi": 0.03962660783206421,
+   "p_approx": 0.6756
+  },
+  "llm_chunked_v2-llm_chunked": {
+   "n": 48,
+   "mean_diff": 0.09809027777777775,
+   "ci_lo": 0.08651620370370368,
+   "ci_hi": 0.10763888888888888,
+   "p_approx": 0.0
+  }
+ },
+ "field_diffs": {
+  "case_number": {
+   "n": 48,
+   "mean_diff": -0.020833333333333332,
+   "ci_lo": -0.0625,
+   "ci_hi": 0.0,
+   "p_approx": 0.7292
+  },
+  "case_number_strict": {
+   "n": 48,
+   "mean_diff": 0.0,
+   "ci_lo": 0.0,
+   "ci_hi": 0.0,
+   "p_approx": 1.0
+  },
+  "court": {
+   "n": 48,
+   "mean_diff": -0.041666666666666664,
+   "ci_lo": -0.10416666666666667,
+   "ci_hi": 0.0,
+   "p_approx": 0.2528
+  },
+  "complainant": {
+   "n": 48,
+   "mean_diff": -0.020833333333333332,
+   "ci_lo": -0.125,
+   "ci_hi": 0.08333333333333333,
+   "p_approx": 0.8732
+  },
+  "accused": {
+   "n": 48,
+   "mean_diff": -0.020833333333333332,
+   "ci_lo": -0.10416666666666667,
+   "ci_hi": 0.0625,
+   "p_approx": 0.8328
+  },
+  "judgment_outcome": {
+   "n": 48,
+   "mean_diff": 0.0,
+   "ci_lo": -0.08333333333333333,
+   "ci_hi": 0.08333333333333333,
+   "p_approx": 1.0
+  },
+  "judgment_date": {
+   "n": 48,
+   "mean_diff": 0.0,
+   "ci_lo": 0.0,
+   "ci_hi": 0.0,
+   "p_approx": 1.0
+  },
+  "judges": {
+   "n": 48,
+   "mean_diff": -0.0744047619047619,
+   "ci_lo": -0.10992063492063492,
+   "ci_hi": -0.04027777777777777,
+   "p_approx": 0.0
+  },
+  "lawyers": {
+   "n": 48,
+   "mean_diff": 0.3033319701047735,
+   "ci_lo": 0.18175150150801797,
+   "ci_hi": 0.4278173329666282,
+   "p_approx": 0.0
+  },
+  "sections_involved": {
+   "n": 45,
+   "mean_diff": -0.060497892964353234,
+   "ci_lo": -0.15657217452883088,
+   "ci_hi": 0.037830300265800774,
+   "p_approx": 0.226
+  }
+ },
+ "by_length": {
+  "<=8k": {
+   "regex": {
+    "four_field": 0.5,
+    "macro10": 0.5,
+    "n": 2
+   },
+   "llm_truncated": {
+    "four_field": 0.5,
+    "macro10": 0.6666666666666667,
+    "n": 2
+   },
+   "llm_chunked": {
+    "four_field": 0.375,
+    "macro10": 0.5958333333333333,
+    "n": 2
+   },
+   "llm_chunked_v2": {
+    "four_field": 0.375,
+    "macro10": 0.5958333333333333,
+    "n": 2
+   }
+  },
+  "8k-30k": {
+   "regex": {
+    "four_field": 0.5217391304347826,
+    "macro10": 0.5826086956521739,
+    "n": 23
+   },
+   "llm_truncated": {
+    "four_field": 0.6956521739130435,
+    "macro10": 0.7642328056926021,
+    "n": 23
+   },
+   "llm_chunked": {
+    "four_field": 0.6956521739130435,
+    "macro10": 0.6781133315216928,
+    "n": 23
+   },
+   "llm_chunked_v2": {
+    "four_field": 0.6956521739130435,
+    "macro10": 0.7621713025361857,
+    "n": 23
+   }
+  },
+  ">30k": {
+   "regex": {
+    "four_field": 0.5543478260869565,
+    "macro10": 0.6086956521739131,
+    "n": 23
+   },
+   "llm_truncated": {
+    "four_field": 0.8478260869565217,
+    "macro10": 0.7573841934404627,
+    "n": 23
+   },
+   "llm_chunked": {
+    "four_field": 0.8043478260869565,
+    "macro10": 0.678767802463398,
+    "n": 23
+   },
+   "llm_chunked_v2": {
+    "four_field": 0.8043478260869565,
+    "macro10": 0.7787678024633979,
+    "n": 23
+   }
+  }
+ },
+ "secondary": {
+  "regex:complainant": {
+   "primary": 0.5625,
+   "swap": 0.5625,
+   "nobrackets": 0.5625,
+   "both": 0.5625,
+   "n": 48
+  },
+  "regex:accused": {
+   "primary": 0.7708333333333334,
+   "swap": 0.7916666666666666,
+   "nobrackets": 0.7708333333333334,
+   "both": 0.7916666666666666,
+   "n": 48
+  },
+  "llm_truncated:complainant": {
+   "primary": 0.5208333333333334,
+   "swap": 0.625,
+   "nobrackets": 0.6458333333333334,
+   "both": 0.75,
+   "n": 48
+  },
+  "llm_truncated:accused": {
+   "primary": 0.5208333333333334,
+   "swap": 0.7708333333333334,
+   "nobrackets": 0.5833333333333334,
+   "both": 0.8333333333333334,
+   "n": 48
+  },
+  "llm_chunked:complainant": {
+   "primary": 0.5,
+   "swap": 0.6041666666666666,
+   "nobrackets": 0.6458333333333334,
+   "both": 0.75,
+   "n": 48
+  },
+  "llm_chunked:accused": {
+   "primary": 0.5,
+   "swap": 0.7291666666666666,
+   "nobrackets": 0.5416666666666666,
+   "both": 0.7708333333333334,
+   "n": 48
+  },
+  "llm_chunked_v2:complainant": {
+   "primary": 0.5,
+   "swap": 0.6041666666666666,
+   "nobrackets": 0.6458333333333334,
+   "both": 0.75,
+   "n": 48
+  },
+  "llm_chunked_v2:accused": {
+   "primary": 0.5,
+   "swap": 0.7291666666666666,
+   "nobrackets": 0.5416666666666666,
+   "both": 0.7708333333333334,
+   "n": 48
+  },
+  "llm_truncated:outcome_merged": {
+   "primary": 0.4791666666666667,
+   "merged": 0.7708333333333334,
+   "n": 48
+  },
+  "llm_chunked:outcome_merged": {
+   "primary": 0.4791666666666667,
+   "merged": 0.75,
+   "n": 48
+  },
+  "llm_chunked_v2:outcome_merged": {
+   "primary": 0.4791666666666667,
+   "merged": 0.75,
+   "n": 48
+  }
+ },
+ "outcome_majority": {
+  "label": "allowed",
+  "share": 0.5416666666666666
+ },
+ "outcome_majority_merged": 0.6875,
+ "counsel_late": {
+  "n_late": 14,
+  "offsets": [
+   6132,
+   8749,
+   18494
+  ],
+  "s2_late": 0.0,
+  "s2_early": 0.9088204365406783
+ },
+ "date_types": {
+  "llm_truncated": {
+   "correct": 48
+  },
+  "llm_chunked": {
+   "wrong": 13,
+   "incomplete": 29,
+   "correct": 6
+  },
+  "llm_chunked_v2": {
+   "correct": 48
+  }
+ },
+ "cost": {
+  "llm_truncated": {
+   "calls": 48,
+   "calls_per_doc": 1.0,
+   "latency_s_new_calls": 917.3670563697815
+  },
+  "llm_chunked": {
+   "calls": 390,
+   "calls_per_doc": 8.125,
+   "latency_s_new_calls": 4934.123131752014
+  }
+ },
+ "tokens": {
+  "calls": 437,
+  "prompt": 755796,
+  "completion": 203802,
+  "total": 959598
+ }
+}
